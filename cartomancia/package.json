@@ -12,7 +12,8 @@
     "audit:sources": "tsx scripts/validate-kb.ts --strict",
     "sources:md": "tsx scripts/gen-sources-md.ts",
     "lacunas": "tsx scripts/gen-lacunas.ts",
-    "check": "npm run typecheck && npm run validate && npm test"
+    "check": "npm run typecheck && npm run validate && npm test",
+    "leitura": "tsx src/cli/leitura.ts"
   },
   "dependencies": {
     "zod": "^4.6.7"

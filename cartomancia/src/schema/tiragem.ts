@@ -18,6 +18,7 @@ export const RegraLeituraSchema = z.enum([
   "perto-longe", // distância ao significador
   "cavalo", // salto do cavalo do xadrez a partir do significador
   "cartas-destino", // 4 cartas finais do layout 4×8+4
+  "carta-tema", // carta que representa o tema da pergunta (ex.: Coração = amor) e suas vizinhas
   "posicional", // cada posição tem um significado próprio
 ]);
 export type RegraLeitura = z.infer<typeof RegraLeituraSchema>;
@@ -31,6 +32,8 @@ export const PosicaoSchema = z
     /** Coordenadas na grade (0-based), quando a tiragem tem forma geométrica. */
     linha: z.number().int().min(0).optional(),
     coluna: z.number().int().min(0).optional(),
+    /** Agrupamento declarado pela fonte, ex.: "destino" (4 cartas finais da Mesa Real 4×8+4), "passado". */
+    grupo: z.string().min(1).optional(),
   })
   .strict();
 export type Posicao = z.infer<typeof PosicaoSchema>;
