@@ -1,63 +1,57 @@
-# ROADMAP
+# ROADMAP — ARCANA · Os Segredos de Padilha
 
-Ordem definida com a usuária: base de conhecimento e motor antes da interface. Cada fase termina com
-`npm run check` verde, `PROJECT_STATE.md` atualizado, commit e push.
+Legenda: [x] feito · [~] em andamento · [ ] a fazer. Critério geral: nada é "feito" com dados fictícios ou simulados.
 
-## Fase 0 — Fundação
-- [x] Pasta `cartomancia/`, `package.json`, TypeScript, Vitest, zod
-- [x] Esquemas: fonte, carta, baralho, tiragem, combinação/técnica, espiritual, camada pessoal, léxico
-- [x] Validador da base (esquema, referências de fonte, duplicatas, citação longa de obra protegida, modo estrito)
-- [x] Scripts: validate, audit:sources, sources:md, lacunas
-- [x] CLAUDE.md, PROJECT_STATE.md, ROADMAP.md, SOURCES.md; ponteiro CLAUDE.md na raiz
-- [x] 8 agentes em `.claude/agents/carto-*.md`
-- [x] Liberação de rede para sites de pesquisa
-**Aceite:** testes de esquema passam; base vazia valida sem erro.
+## 1. Pesquisa documental [~]
+- [~] Edição/autoria do baralho da usuária, manual, métodos de 9 cartas, combinações, personagens, traição (agente 1).
+- [~] Maria Padilha: história documentada, Umbanda/Quimbanda, distinções, orações e práticas documentadas (agente 5).
+- [ ] Conferir a lista das 36 cartas com as **fotos do manual** (depende da usuária).
+- Aceite: `npm run audit:sources` sem erro; SOURCES.md gerado; lacunas declaradas.
 
-## Fase 1 — Pesquisa documental (agentes 1 e 5)
-- [ ] Maria Padilha (Os Mistérios): edição, numeração e nomes das 36 cartas, método de leitura publicado, história
-      documentada (María de Padilla → Inquisição → Umbanda/Quimbanda; estudos acadêmicos)
-- [ ] Lenormand/Baralho Cigano: origem (Hechtel c.1799), folheto "Philippe Lenormand", cartas-naipe, nomes brasileiros,
-      técnicas (pares, Mesa Real, casas, perto/longe, cavalo, espelho), tiragens brasileiras, nota sobre "cigano"
-- [ ] Marselha: história e as 78 cartas a partir de fontes em domínio público (Mathers 1888, Papus, Wirth…) e estudos
-- [ ] Espiritual: Maria Padilha/Pombagira, Santa Sara Kali, tradição cigana no Brasil, orações com situação de autoria
-**Aceite:** `npm run validate` sem erros; toda fonte com referência, nota A/B/C, licença e modo de consulta;
-search-logs preenchidos; lacunas registradas.
+## 2. Enciclopédia das 36 cartas [ ]
+- Todos os campos da ficha; 30 âmbitos desenvolvidos; proveniência por item. Aceite: 36/36 fichas, 1080/1080 células
+  de âmbito, nenhum item sem natureza; COBERTURA.md separa fonte/tradição/sistema.
 
-## Fase 2 — Enciclopédia (agente 2)
-- [ ] `kb/decks/lenormand/cards.json` — 36 cartas
-- [ ] `kb/decks/marselha/cards.json` — 78 cartas
-- [ ] `kb/decks/maria-padilha/cards.json` — 36 cartas (nomes/números com fonte; significados pela camada pessoal)
-**Aceite:** contagens 36/78/36 no modo estrito; zero referência quebrada; LACUNAS.md atualizado.
+## 3. Interpretações posicionais [ ]
+- Métodos de 9 cartas: documentados (se a pesquisa achar), adaptações declaradas, **método matricial contextual
+  avançado** (complementar) com adaptação aos 30 âmbitos. 324 relações carta×posição; 9.720 compostas.
 
-## Fase 3 — Combinações, tiragens e técnicas (agente 3)
-- [ ] Tiragens com fonte por baralho (linha de 3/5, quadrado 3×3, Mesa Real 4×9 e 4×8+4, cruz/tiragens do Marselha…)
-- [ ] Regra de pares do Lenormand e combinações atestadas
-- [ ] Técnicas da Mesa Real com parâmetros citados
-**Aceite:** geometria validada; toda regra usada pelo motor tem fonte.
+## 4. Combinações [ ]
+- Pares curados por prioridade (personagens, traição, exemplos da usuária) + composição por regra rotulada para os
+  demais (630/1.260). Regras de tríade (7.140 tratadas por regra semântica).
 
-## Fase 4 — Motor interpretativo (agente 4)
-- [ ] RNG (crypto + semente), sorteio, layout e geometria
-- [ ] Fatos interpretativos + gramáticas (lenormand, marselha, maria-padilha)
-- [ ] Composição pt-BR com rastreabilidade por frase; precedência Meus significados > base > regra
-- [ ] Classificação da pergunta (léxico) e alerta de crise
-- [ ] CLI `npm run leitura`
-**Aceite:** testes unitários, de propriedade e golden; leitura de ponta a ponta para os 3 baralhos.
+## 5. Motor semântico [~]
+- [x] Entendimento da pergunta (âmbito, tipo, pessoa, período, natureza, sensíveis, crise) — léxico local.
+- [ ] Mesa 3×3: análises A–L; veredito oracular; 15 blocos; 3 estilos; curto/profundo; oração e prática por resultado.
+- [ ] Caso obrigatório do casamento + testes por âmbito + propriedades (cobertura, coerência, segurança, < 1 s).
 
-## Fase 5 — Orações, rituais e tradições (agente 5)
-- [ ] `kb/espiritual/*.json` com situação de autoria; texto integral só em domínio público/tradicional com fonte
-**Aceite:** validador sem erro (inclui bloqueio de texto integral apoiado em fonte protegida).
+## 6. Design system [~]
+- Tokens (paleta, tipografia, molduras), componentes, selos de proveniência e de veredito (agente 6).
 
-## Fase 6 — UX/UI (agente 6)
-- [ ] Fluxos, wireframes, tokens, acessibilidade em `docs/design/`
+## 7. Interface mobile [ ]
+- React + TS + Vite + Tailwind; telas Início, Nova consulta, Resultados (abas), ficha da carta.
 
-## Fase 7 — PWA (agente 7)
-- [ ] Vite + Preact, offline, IndexedDB, backup JSON, editor Meus significados/Minhas tiragens, consulentes e histórico
-**Aceite:** build; Playwright e2e (leitura completa, offline, persistência, import/export); axe sem violações graves.
+## 8. Modo Live [ ]
+- Pergunta digitada/ditada → âmbito → 9 cartas (número, teclado, busca, visual, colar "31, 26, 28…", arrastar,
+  bloqueio de repetição) → "Revelar leitura"; fonte maior, copiar frase, curto/profundo, teleprompter.
 
-## Fase 8 — Auditoria (agente 8)
-- [ ] `docs/AUDITORIA.md` independente + correções
+## 9. Orações e práticas [~]
+- 16 categorias de oração, 12 de prática; tradicional (com fonte) / autoral / neutra; segurança.
 
-## Backlog (depois do MVP)
-- Imagens históricas em domínio público (Marselha Conver/Dodal; Lenormand antigo) com atribuição
-- Sincronização opcional entre aparelhos (sem servidor pago)
-- Estatísticas pessoais de tiragens
+## 10. Estudo [ ]
+- Enciclopédia, flashcards, exercícios, quiz, combinações, simulação, posicional, comparação, revisão espaçada,
+  favoritos, anotações.
+
+## 11. Histórico e privacidade [ ]
+- Salvar, buscar, filtrar, observações, exportar, excluir definitivamente, anonimizar; importação do manual privado e
+  das fotos das cartas; notas pessoais.
+
+## 12. IA opcional [ ]
+- Backend seguro (chave fora do frontend), cache, limite de custo, só os dados das 9 cartas, desligável, fallback local.
+
+## 13. Testes e auditoria [ ]
+- Unitários, integração, e2e (Playwright), acessibilidade; auditoria independente (agente 8) em `docs/AUDITORIA.md`.
+
+## 14. Instalação e publicação [ ]
+- PWA instalável no iPhone; manual de uso; instruções de instalação, publicação segura, atualização da base;
+  estimativa de custos. Publicação só com aprovação da usuária.

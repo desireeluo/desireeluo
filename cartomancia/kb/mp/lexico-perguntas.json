@@ -1,0 +1,507 @@
+{
+ "versao": 1,
+ "tipos": [
+  {
+   "tipo": "traicao",
+   "padroes": [
+    "trai*",
+    "traicao",
+    "chifre*",
+    "amante*",
+    "outra pessoa",
+    "outra mulher",
+    "outro homem",
+    "terceira pessoa",
+    "pulando a cerca",
+    "infiel",
+    "infidelidade",
+    "fiel"
+   ]
+  },
+  {
+   "tipo": "interferencia-espiritual",
+   "padroes": [
+    "trabalho feito",
+    "trabalho espiritual",
+    "macumba",
+    "feitic*",
+    "amarrac*",
+    "demanda",
+    "carga espiritual",
+    "olho gordo",
+    "mau olhado",
+    "inveja espiritual",
+    "energia negativa",
+    "fizeram algo",
+    "fizeram trabalho",
+    "quebranto",
+    "encosto"
+   ]
+  },
+  {
+   "tipo": "interesse-financeiro",
+   "padroes": [
+    "interesse financeiro",
+    "interesseir*",
+    "por dinheiro",
+    "pelo dinheiro",
+    "golpe",
+    "me usando",
+    "so quer dinheiro"
+   ]
+  },
+  {
+   "tipo": "falsidade",
+   "padroes": [
+    "falsidade",
+    "fals*",
+    "mentindo",
+    "mentir",
+    "mentira*",
+    "engan*",
+    "sincer*",
+    "verdade",
+    "esconde*",
+    "escondendo",
+    "jogo duplo",
+    "duas caras"
+   ]
+  },
+  {
+   "tipo": "inveja",
+   "padroes": [
+    "inveja*",
+    "invejos*",
+    "olho grande",
+    "cobic*"
+   ]
+  },
+  {
+   "tipo": "retorno",
+   "padroes": [
+    "volt*",
+    "retorn*",
+    "reconcili*",
+    "reatar",
+    "reaproxim*",
+    "de volta",
+    "procurar",
+    "me procurar",
+    "vai me procurar"
+   ]
+  },
+  {
+   "tipo": "termino",
+   "padroes": [
+    "vai terminar",
+    "terminar",
+    "separar",
+    "separacao",
+    "divorci*",
+    "acabar",
+    "acabou",
+    "romper",
+    "vai me deixar",
+    "me largar",
+    "fim"
+   ]
+  },
+  {
+   "tipo": "desejo",
+   "padroes": [
+    "desej*",
+    "tesao",
+    "atracao",
+    "atraid*",
+    "sente vontade",
+    "quer ficar comigo"
+   ]
+  },
+  {
+   "tipo": "sentimento",
+   "padroes": [
+    "me ama",
+    "ama",
+    "gosta de mim",
+    "gosta",
+    "sente",
+    "sentimento*",
+    "pensa em mim",
+    "sente falta",
+    "saudade*",
+    "esqueceu"
+   ]
+  },
+  {
+   "tipo": "intencao",
+   "padroes": [
+    "intenc*",
+    "quer comigo",
+    "quer de mim",
+    "pretende",
+    "quais os planos",
+    "esta jogando",
+    "serio comigo",
+    "o que quer"
+   ]
+  },
+  {
+   "tipo": "conquista",
+   "padroes": [
+    "vou conseguir",
+    "consigo",
+    "conseguir",
+    "vou passar",
+    "passar na",
+    "aprovad*",
+    "ser contratad*",
+    "vai dar certo",
+    "dar certo",
+    "vou ganhar",
+    "ganhar o processo",
+    "vai sair"
+   ]
+  },
+  {
+   "tipo": "prosperidade",
+   "padroes": [
+    "prosper*",
+    "vou prosperar",
+    "dinheiro vai",
+    "melhorar financeiramente",
+    "vida financeira",
+    "abundancia",
+    "lucr*"
+   ]
+  },
+  {
+   "tipo": "decisao",
+   "padroes": [
+    "devo",
+    "deveria",
+    "aceito",
+    "aceitar",
+    "vale a pena",
+    "ou nao",
+    "escolher",
+    "escolho",
+    "fico ou",
+    "vou ou",
+    "e melhor"
+   ]
+  },
+  {
+   "tipo": "tempo",
+   "padroes": [
+    "quando",
+    "quanto tempo",
+    "em que mes",
+    "em que epoca",
+    "ate quando",
+    "demora",
+    "vai demorar"
+   ]
+  },
+  {
+   "tipo": "causa",
+   "padroes": [
+    "por que",
+    "porque",
+    "qual o motivo",
+    "qual a causa",
+    "o que causou",
+    "motivo"
+   ]
+  },
+  {
+   "tipo": "caminho",
+   "padroes": [
+    "meu caminho",
+    "qual caminho",
+    "que caminho",
+    "rumo",
+    "direcao",
+    "proposito",
+    "missao"
+   ]
+  },
+  {
+   "tipo": "orientacao",
+   "padroes": [
+    "o que devo saber",
+    "o que preciso saber",
+    "o que as cartas",
+    "orientacao",
+    "conselho",
+    "como esta",
+    "como vai",
+    "o que esperar",
+    "o que vem"
+   ]
+  }
+ ],
+ "pessoas": [
+  {
+   "referencia": "ex",
+   "padroes": [
+    "ex",
+    "ex marido",
+    "ex mulher",
+    "ex namorad*",
+    "ex esposa",
+    "ex companheir*"
+   ]
+  },
+  {
+   "referencia": "conjuge",
+   "padroes": [
+    "marido",
+    "esposa",
+    "esposo",
+    "meu casamento",
+    "conjuge"
+   ]
+  },
+  {
+   "referencia": "parceiro",
+   "padroes": [
+    "namorad*",
+    "companheir*",
+    "parceir*",
+    "noiv*",
+    "ficante",
+    "boy",
+    "crush",
+    "ele",
+    "ela"
+   ]
+  },
+  {
+   "referencia": "terceiro",
+   "padroes": [
+    "amante",
+    "outra mulher",
+    "outro homem",
+    "outra pessoa",
+    "terceira pessoa",
+    "rival"
+   ]
+  },
+  {
+   "referencia": "familiar",
+   "padroes": [
+    "mae",
+    "pai",
+    "filh*",
+    "irma*",
+    "sogr*",
+    "cunhad*",
+    "tia",
+    "tio",
+    "avo",
+    "primo",
+    "prima",
+    "enteado",
+    "enteada"
+   ]
+  },
+  {
+   "referencia": "amigo",
+   "padroes": [
+    "amig*"
+   ]
+  },
+  {
+   "referencia": "colega",
+   "padroes": [
+    "colega*",
+    "chefe",
+    "patrao",
+    "patroa",
+    "gerente",
+    "socio",
+    "socia"
+   ]
+  }
+ ],
+ "periodos": [
+  {
+   "periodo": "imediato",
+   "padroes": [
+    "hoje",
+    "agora",
+    "esta semana",
+    "essa semana",
+    "nos proximos dias",
+    "amanha"
+   ]
+  },
+  {
+   "periodo": "curto prazo",
+   "padroes": [
+    "este mes",
+    "esse mes",
+    "proximo mes",
+    "proximas semanas",
+    "em breve",
+    "logo"
+   ]
+  },
+  {
+   "periodo": "medio prazo",
+   "padroes": [
+    "proximos meses",
+    "este semestre",
+    "esse semestre",
+    "ate o fim do ano",
+    "este ano",
+    "esse ano"
+   ]
+  },
+  {
+   "periodo": "longo prazo",
+   "padroes": [
+    "proximo ano",
+    "ano que vem",
+    "futuro",
+    "longo prazo",
+    "daqui a anos"
+   ]
+  },
+  {
+   "periodo": "passado",
+   "padroes": [
+    "no passado",
+    "antes",
+    "aconteceu",
+    "por que aconteceu",
+    "o que houve"
+   ]
+  }
+ ],
+ "sensiveis": [
+  {
+   "assunto": "saude",
+   "padroes": [
+    "saude",
+    "doenc*",
+    "doente",
+    "cirurgia",
+    "exame*",
+    "tratamento",
+    "cancer",
+    "hospital",
+    "remedio*",
+    "medic*"
+   ]
+  },
+  {
+   "assunto": "gravidez",
+   "padroes": [
+    "gravid*",
+    "engravid*",
+    "gestac*",
+    "bebe",
+    "filho vem",
+    "positivo no teste"
+   ]
+  },
+  {
+   "assunto": "morte",
+   "padroes": [
+    "morte",
+    "morrer",
+    "morre",
+    "falecer",
+    "falecimento",
+    "quanto tempo de vida"
+   ]
+  },
+  {
+   "assunto": "crime",
+   "padroes": [
+    "crime",
+    "roub*",
+    "furt*",
+    "preso",
+    "prisao",
+    "policia",
+    "golpe",
+    "assassin*"
+   ]
+  },
+  {
+   "assunto": "diagnostico",
+   "padroes": [
+    "diagnostic*",
+    "depressao",
+    "ansiedade",
+    "transtorno",
+    "bipolar",
+    "autismo",
+    "tdah"
+   ]
+  },
+  {
+   "assunto": "resultado-judicial",
+   "padroes": [
+    "ganhar o processo",
+    "ganho o processo",
+    "resultado do processo",
+    "sentenca",
+    "juiz vai",
+    "vou ganhar a causa",
+    "perder o processo"
+   ]
+  },
+  {
+   "assunto": "acusacao-infidelidade",
+   "padroes": [
+    "trai*",
+    "amante",
+    "chifre*",
+    "infiel",
+    "outra mulher",
+    "outro homem"
+   ]
+  },
+  {
+   "assunto": "violencia",
+   "padroes": [
+    "me bate",
+    "bateu",
+    "agress*",
+    "violen*",
+    "ameac*",
+    "medo dele",
+    "medo dela",
+    "me machuca",
+    "abuso",
+    "abusiv*",
+    "espanc*"
+   ]
+  },
+  {
+   "assunto": "risco-de-vida",
+   "padroes": [
+    "me matar",
+    "me mata",
+    "vai me matar",
+    "risco de vida"
+   ]
+  }
+ ],
+ "crise": [
+  "me matar",
+  "tirar minha vida",
+  "tirar a minha vida",
+  "suicid*",
+  "nao quero mais viver",
+  "quero morrer",
+  "acabar com tudo",
+  "me machucar",
+  "me cortar",
+  "sem saida",
+  "nao aguento mais viver"
+ ]
+}

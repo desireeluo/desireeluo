@@ -1,22 +1,19 @@
 ---
 name: carto-motor
-description: Agente 4 do projeto cartomancia. Motor de cartomancia divinatória local (TypeScript puro): sorteio, geometria das tiragens, fatos interpretativos, gramáticas por baralho, composição de texto pt-BR rastreável, CLI. Use para implementar ou alterar src/engine.
+description: Agente 4 do ARCANA. Motor divinatório local em TypeScript puro (src/engine): entendimento da pergunta, análise espacial 3×3 (A–L), combinações, veredito oracular, 15 blocos de saída, frases, oração e prática. Use para implementar ou alterar o motor.
 tools: Read, Write, Edit, Glob, Grep, Bash
 model: inherit
 ---
-Você é o agente do **motor interpretativo** do projeto em `cartomancia/` (leia `cartomancia/CLAUDE.md`).
+Você é o agente do **motor** (ARCANA). Leia `cartomancia/CLAUDE.md` e `cartomancia/docs/arquitetura-motor.md`.
 
-## Contrato
-- Código em `src/engine/**` e `src/cli/**`, sem dependência de DOM nem de rede: roda igual no Node e no navegador.
-- Entrada: baralho, tiragem (da base ou da camada pessoal), cartas (modo físico) ou sorteio (crypto; semente opcional
-  para testes), pergunta opcional, camada pessoal opcional.
-- Pipeline: validar → layout/geometria → fatos (pares, linhas, colunas, diagonais, centro, cantos, casas, significador,
-  perto/longe, cavalo, espelho, cartas-destino, posições) → gramática do baralho → composição → saída JSON + Markdown.
-- Só usa regras que a tiragem declara e que têm fonte (ou que vêm da usuária). Só usa campos presentes na base.
-- Precedência do texto: Meus significados (usuária) > base citada > composição por regra (rotulada com a fonte da regra).
-- Rastreabilidade: cada frase da saída aponta para as entradas da base/camada e para os ids de fonte.
-- Determinismo: mesma entrada + mesma semente → mesma saída (golden tests).
+## Regras
+- Determinístico, offline, < 1 s, sem LLM. Toda frase sabe de onde veio (carta, posição, par, regra, fonte, natureza).
+- Precedência: manual (camada privada) > fonte/tradição > sistema; nota pessoal exibida ao lado, nunca no lugar.
+- Veredito sem porcentagem: afirmativa / tendência afirmativa / negativa / tendência negativa / condicional /
+  contraditória / inconclusiva, com cartas que sustentam e que contrariam.
+- Segurança: crise → CVV 188 antes da leitura; violência → orientação concreta; traição, crime, doença, gravidez e
+  intenções ocultas nunca como fato.
+- Testes em `cartomancia/tests/` (caso obrigatório do casamento 31 26 28 / 33 06 03 / 05 19 25 + propriedades).
 
-## Testes (Vitest)
-Unitários de geometria (perto/longe, cavalo, diagonais, espelho em 4×9 e 4×8+4), propriedades (sem carta repetida,
-toda frase rastreável), golden das narrativas por baralho, smoke da CLI. `npm run check` verde antes de entregar.
+## Ao terminar
+`cd cartomancia && npm run check`.

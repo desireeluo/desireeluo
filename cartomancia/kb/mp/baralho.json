@@ -1,0 +1,335 @@
+{
+  "formato": "arcana/baralho-mp",
+  "nome": "Baralho de Maria Padilha (36 cartas)",
+  "total_cartas": 36,
+  "lista_origem": "Lista e numeração fornecidas pela usuária em 2026-12-06, a conferir com as fotografias do manual da edição dela.",
+  "lista_conferida_com_manual": false,
+  "cartas": [
+    {
+      "id": "mp-01",
+      "numero": 1,
+      "nome": "Cristais",
+      "curto": "Cristais",
+      "busca": []
+    },
+    {
+      "id": "mp-02",
+      "numero": 2,
+      "nome": "Lápis",
+      "curto": "Lápis",
+      "busca": []
+    },
+    {
+      "id": "mp-03",
+      "numero": 3,
+      "nome": "Luva",
+      "curto": "Luva",
+      "busca": []
+    },
+    {
+      "id": "mp-04",
+      "numero": 4,
+      "nome": "Vela",
+      "curto": "Vela",
+      "busca": []
+    },
+    {
+      "id": "mp-05",
+      "numero": 5,
+      "nome": "Moedas",
+      "curto": "Moedas",
+      "busca": []
+    },
+    {
+      "id": "mp-06",
+      "numero": 6,
+      "nome": "Vaso de Flores",
+      "curto": "Flores",
+      "busca": [
+        "flores",
+        "vaso"
+      ]
+    },
+    {
+      "id": "mp-07",
+      "numero": 7,
+      "nome": "Lua",
+      "curto": "Lua",
+      "busca": []
+    },
+    {
+      "id": "mp-08",
+      "numero": 8,
+      "nome": "Lâmpada",
+      "curto": "Lâmpada",
+      "busca": []
+    },
+    {
+      "id": "mp-09",
+      "numero": 9,
+      "nome": "Poltrona Negra",
+      "curto": "Poltrona Negra",
+      "busca": []
+    },
+    {
+      "id": "mp-10",
+      "numero": 10,
+      "nome": "Corda com Nó",
+      "curto": "Corda",
+      "busca": [
+        "corda",
+        "no",
+        "nó"
+      ]
+    },
+    {
+      "id": "mp-11",
+      "numero": 11,
+      "nome": "Menorah",
+      "curto": "Menorah",
+      "busca": [
+        "menora",
+        "candelabro"
+      ]
+    },
+    {
+      "id": "mp-12",
+      "numero": 12,
+      "nome": "Punhal",
+      "curto": "Punhal",
+      "busca": []
+    },
+    {
+      "id": "mp-13",
+      "numero": 13,
+      "nome": "Taça com Anel de Cobra",
+      "curto": "Taça",
+      "busca": [
+        "taca",
+        "taça",
+        "anel de cobra",
+        "cobra"
+      ]
+    },
+    {
+      "id": "mp-14",
+      "numero": 14,
+      "nome": "Pulseira de Ouro",
+      "curto": "Pulseira",
+      "busca": [
+        "pulseira",
+        "ouro"
+      ]
+    },
+    {
+      "id": "mp-15",
+      "numero": 15,
+      "nome": "Triângulo e Ovo",
+      "curto": "Triângulo",
+      "busca": [
+        "triangulo",
+        "ovo"
+      ]
+    },
+    {
+      "id": "mp-16",
+      "numero": 16,
+      "nome": "Quadro de Palhaço",
+      "curto": "Palhaço",
+      "busca": [
+        "palhaco",
+        "palhaço",
+        "quadro"
+      ]
+    },
+    {
+      "id": "mp-17",
+      "numero": 17,
+      "nome": "Balança",
+      "curto": "Balança",
+      "busca": []
+    },
+    {
+      "id": "mp-18",
+      "numero": 18,
+      "nome": "Rosa Vermelha",
+      "curto": "Rosa Vermelha",
+      "busca": []
+    },
+    {
+      "id": "mp-19",
+      "numero": 19,
+      "nome": "Cigarro Aceso",
+      "curto": "Cigarro",
+      "busca": [
+        "cigarro"
+      ]
+    },
+    {
+      "id": "mp-20",
+      "numero": 20,
+      "nome": "Luz Vermelha",
+      "curto": "Luz Vermelha",
+      "busca": [
+        "luz"
+      ]
+    },
+    {
+      "id": "mp-21",
+      "numero": 21,
+      "nome": "Véu da Noiva",
+      "curto": "Véu",
+      "busca": [
+        "veu",
+        "noiva"
+      ]
+    },
+    {
+      "id": "mp-22",
+      "numero": 22,
+      "nome": "Mãos que se Cumprimentam",
+      "curto": "Mãos",
+      "busca": [
+        "maos",
+        "mãos",
+        "cumprimento",
+        "aperto de maos"
+      ]
+    },
+    {
+      "id": "mp-23",
+      "numero": 23,
+      "nome": "Âncora",
+      "curto": "Âncora",
+      "busca": []
+    },
+    {
+      "id": "mp-24",
+      "numero": 24,
+      "nome": "Calça de Homem",
+      "curto": "Calça",
+      "busca": [
+        "calca",
+        "homem calça"
+      ]
+    },
+    {
+      "id": "mp-25",
+      "numero": 25,
+      "nome": "Saia de Mulher",
+      "curto": "Saia",
+      "busca": [
+        "saia"
+      ]
+    },
+    {
+      "id": "mp-26",
+      "numero": 26,
+      "nome": "Perfil de uma Mulher",
+      "curto": "Mulher",
+      "busca": [
+        "consulente",
+        "perfil mulher",
+        "mulher"
+      ]
+    },
+    {
+      "id": "mp-27",
+      "numero": 27,
+      "nome": "Perfil de um Homem",
+      "curto": "Homem",
+      "busca": [
+        "consulente masculino",
+        "perfil homem",
+        "homem"
+      ]
+    },
+    {
+      "id": "mp-28",
+      "numero": 28,
+      "nome": "Cão",
+      "curto": "Cão",
+      "busca": [
+        "cao",
+        "cachorro"
+      ]
+    },
+    {
+      "id": "mp-29",
+      "numero": 29,
+      "nome": "Estrela de Davi",
+      "curto": "Estrela",
+      "busca": [
+        "estrela",
+        "davi"
+      ]
+    },
+    {
+      "id": "mp-30",
+      "numero": 30,
+      "nome": "Ferradura",
+      "curto": "Ferradura",
+      "busca": []
+    },
+    {
+      "id": "mp-31",
+      "numero": 31,
+      "nome": "Malandro",
+      "curto": "Malandro",
+      "busca": []
+    },
+    {
+      "id": "mp-32",
+      "numero": 32,
+      "nome": "Janela de Casa",
+      "curto": "Janela",
+      "busca": [
+        "janela",
+        "casa"
+      ]
+    },
+    {
+      "id": "mp-33",
+      "numero": 33,
+      "nome": "Porta da Rua",
+      "curto": "Porta",
+      "busca": [
+        "porta",
+        "rua"
+      ]
+    },
+    {
+      "id": "mp-34",
+      "numero": 34,
+      "nome": "Borboleta sobre a Flor",
+      "curto": "Borboleta",
+      "busca": [
+        "borboleta"
+      ]
+    },
+    {
+      "id": "mp-35",
+      "numero": 35,
+      "nome": "Colar Arrebentado",
+      "curto": "Colar",
+      "busca": [
+        "colar"
+      ]
+    },
+    {
+      "id": "mp-36",
+      "numero": 36,
+      "nome": "Caminhos de Sol",
+      "curto": "Caminhos",
+      "busca": [
+        "caminhos",
+        "sol"
+      ]
+    }
+  ],
+  "lacunas": [
+    "edicao: identificar pela capa/créditos do manual (fotos)",
+    "descricao",
+    "historia"
+  ]
+}

@@ -1,0 +1,707 @@
+[
+ {
+  "id": "fidelidade",
+  "nome": "Fidelidade e confiança",
+  "familia": "amor",
+  "descricao": "Lealdade, confiança, suspeita de traição ou de terceira pessoa na relação.",
+  "termos": [
+   "fidel*",
+   "infidel*",
+   "trai*",
+   "chifre*",
+   "amante*",
+   "outra pessoa",
+   "outra mulher",
+   "outro homem",
+   "terceira pessoa",
+   "terceiro",
+   "confiar",
+   "confianca",
+   "desconfi*",
+   "lealdade",
+   "leal",
+   "pulando a cerca"
+  ],
+  "tipos_frequentes": [
+   "traicao",
+   "falsidade"
+  ]
+ },
+ {
+  "id": "reconciliacao",
+  "nome": "Reconciliação",
+  "familia": "amor",
+  "descricao": "Retorno, volta, reaproximação depois de afastamento ou rompimento.",
+  "termos": [
+   "volt*",
+   "retorn*",
+   "reconcili*",
+   "reatar",
+   "reata*",
+   "reaproxim*",
+   "de volta",
+   "voltar comigo",
+   "volta pra mim"
+  ],
+  "tipos_frequentes": [
+   "retorno",
+   "sentimento"
+  ]
+ },
+ {
+  "id": "separacao",
+  "nome": "Separação",
+  "familia": "amor",
+  "descricao": "Término, divórcio, rompimento, afastamento definitivo.",
+  "termos": [
+   "separ*",
+   "divorci*",
+   "termin*",
+   "rompiment*",
+   "romper",
+   "fim do relacionamento",
+   "acabar",
+   "acabou",
+   "largar"
+  ],
+  "tipos_frequentes": [
+   "termino",
+   "decisao"
+  ]
+ },
+ {
+  "id": "ex",
+  "nome": "Ex-relacionamentos",
+  "familia": "amor",
+  "descricao": "Pessoas de relações passadas e o que ainda atua delas.",
+  "termos": [
+   "ex",
+   "ex marido",
+   "ex mulher",
+   "ex namorad*",
+   "ex esposa",
+   "ex companheir*",
+   "antigo amor",
+   "antiga namorada",
+   "antigo namorado"
+  ],
+  "tipos_frequentes": [
+   "retorno",
+   "sentimento",
+   "intencao"
+  ]
+ },
+ {
+  "id": "casamento",
+  "nome": "Casamento",
+  "familia": "amor",
+  "descricao": "Vida conjugal, união estável, compromisso firmado, noivado.",
+  "termos": [
+   "casament*",
+   "casad*",
+   "casar",
+   "marido",
+   "esposa",
+   "esposo",
+   "conjug*",
+   "noiv*",
+   "uniao estavel",
+   "alianca",
+   "matrimonio",
+   "bodas"
+  ],
+  "tipos_frequentes": [
+   "orientacao",
+   "traicao",
+   "termino"
+  ]
+ },
+ {
+  "id": "relacionamento-recente",
+  "nome": "Relacionamentos recentes",
+  "familia": "amor",
+  "descricao": "Conhecidos há pouco, ficantes, inícios, aplicativos de encontro.",
+  "termos": [
+   "ficante",
+   "ficando",
+   "conheci",
+   "comecei a sair",
+   "saindo com",
+   "aplicativo",
+   "crush",
+   "paquera",
+   "flerte",
+   "recente",
+   "novo relacionamento",
+   "novo amor",
+   "pessoa nova"
+  ],
+  "tipos_frequentes": [
+   "intencao",
+   "sentimento",
+   "conquista"
+  ]
+ },
+ {
+  "id": "desejo",
+  "nome": "Desejo e sexualidade",
+  "familia": "amor",
+  "descricao": "Atração, desejo, vida sexual e química entre as pessoas.",
+  "termos": [
+   "desej*",
+   "atracao",
+   "atraid*",
+   "tesao",
+   "sexo",
+   "sexual*",
+   "intimidade",
+   "quimica",
+   "seduc*"
+  ],
+  "tipos_frequentes": [
+   "desejo"
+  ]
+ },
+ {
+  "id": "sentimentos",
+  "nome": "Sentimentos",
+  "familia": "amor",
+  "descricao": "O que a pessoa sente; afeto, amor, indiferença, mágoa.",
+  "termos": [
+   "sente",
+   "sentiment*",
+   "gosta de mim",
+   "me ama",
+   "ama",
+   "amor por mim",
+   "pensa em mim",
+   "saudade*",
+   "magoa*",
+   "sentir"
+  ],
+  "tipos_frequentes": [
+   "sentimento"
+  ]
+ },
+ {
+  "id": "intencoes",
+  "nome": "Intenções",
+  "familia": "relacoes",
+  "descricao": "O que alguém pretende; interesse verdadeiro, segundas intenções.",
+  "termos": [
+   "intenc*",
+   "pretende",
+   "quer comigo",
+   "quer de mim",
+   "interesse*",
+   "interesseir*",
+   "segundas intencoes",
+   "planos comigo",
+   "esta jogando"
+  ],
+  "tipos_frequentes": [
+   "intencao",
+   "interesse-financeiro",
+   "falsidade"
+  ]
+ },
+ {
+  "id": "comunicacao",
+  "nome": "Comunicação",
+  "familia": "relacoes",
+  "descricao": "Conversas, mensagens, silêncio, notícias, mal-entendidos.",
+  "termos": [
+   "mensag*",
+   "ligar",
+   "ligacao",
+   "conversa*",
+   "falar comigo",
+   "contato",
+   "noticia*",
+   "responder",
+   "resposta",
+   "sumiu",
+   "bloqueou",
+   "silencio",
+   "whatsapp"
+  ],
+  "tipos_frequentes": [
+   "orientacao",
+   "retorno"
+  ]
+ },
+ {
+  "id": "amor",
+  "nome": "Amor",
+  "familia": "amor",
+  "descricao": "Vida amorosa em geral, quando a pergunta não é mais específica.",
+  "termos": [
+   "amor*",
+   "amorosa",
+   "amoroso",
+   "namor*",
+   "relacionament*",
+   "paixao",
+   "apaixon*",
+   "coracao",
+   "companheir*",
+   "parceir*",
+   "alma gemea"
+  ],
+  "tipos_frequentes": [
+   "sentimento",
+   "orientacao"
+  ]
+ },
+ {
+  "id": "amizades",
+  "nome": "Amizades",
+  "familia": "relacoes",
+  "descricao": "Amigos, lealdade entre amigos, grupos sociais.",
+  "termos": [
+   "amig*",
+   "amizade*",
+   "colega de infancia",
+   "turma",
+   "grupo de amigos"
+  ],
+  "tipos_frequentes": [
+   "falsidade",
+   "inveja",
+   "intencao"
+  ]
+ },
+ {
+  "id": "familia",
+  "nome": "Família",
+  "familia": "relacoes",
+  "descricao": "Pais, filhos, irmãos, parentes, convivência familiar, herança afetiva.",
+  "termos": [
+   "famili*",
+   "mae",
+   "pai",
+   "filh*",
+   "irma*",
+   "sogr*",
+   "cunhad*",
+   "parente*",
+   "tia",
+   "tio",
+   "avo",
+   "avos",
+   "primo",
+   "prima",
+   "enteado",
+   "enteada",
+   "nora",
+   "genro"
+  ],
+  "tipos_frequentes": [
+   "orientacao",
+   "inveja",
+   "falsidade"
+  ]
+ },
+ {
+  "id": "conflitos",
+  "nome": "Conflitos interpessoais",
+  "familia": "relacoes",
+  "descricao": "Brigas, desavenças, rivalidade, inimizade, disputas pessoais.",
+  "termos": [
+   "brig*",
+   "conflit*",
+   "discuss*",
+   "desaven*",
+   "inimig*",
+   "rival*",
+   "intriga",
+   "fofoca",
+   "perseguic*",
+   "raiva de mim",
+   "me odeia"
+  ],
+  "tipos_frequentes": [
+   "inveja",
+   "falsidade",
+   "intencao"
+  ]
+ },
+ {
+  "id": "trabalho",
+  "nome": "Trabalho",
+  "familia": "trabalho",
+  "descricao": "Emprego atual, ambiente de trabalho, chefia e colegas, demissão, vaga.",
+  "termos": [
+   "trabalh*",
+   "emprego*",
+   "empreg*",
+   "servico",
+   "chefe",
+   "patrao",
+   "patroa",
+   "colega*",
+   "demiss*",
+   "demitid*",
+   "vaga",
+   "entrevista",
+   "contratad*",
+   "contratacao",
+   "salario"
+  ],
+  "tipos_frequentes": [
+   "conquista",
+   "decisao",
+   "inveja"
+  ]
+ },
+ {
+  "id": "carreira",
+  "nome": "Carreira",
+  "familia": "trabalho",
+  "descricao": "Trajetória profissional, promoção, transição de área, reconhecimento.",
+  "termos": [
+   "carreira",
+   "promoc*",
+   "profiss*",
+   "cargo",
+   "crescer profissionalmente",
+   "mudar de area",
+   "reconheciment*",
+   "concurso"
+  ],
+  "tipos_frequentes": [
+   "conquista",
+   "decisao",
+   "caminho"
+  ]
+ },
+ {
+  "id": "empreendedorismo",
+  "nome": "Empreendedorismo",
+  "familia": "trabalho",
+  "descricao": "Abrir negócio próprio, iniciar um projeto, autonomia profissional.",
+  "termos": [
+   "empreend*",
+   "abrir um negocio",
+   "abrir negocio",
+   "abrir uma loja",
+   "negocio proprio",
+   "meu proprio negocio",
+   "autonom*",
+   "startup"
+  ],
+  "tipos_frequentes": [
+   "decisao",
+   "prosperidade",
+   "conquista"
+  ]
+ },
+ {
+  "id": "negocios",
+  "nome": "Negócios",
+  "familia": "trabalho",
+  "descricao": "Empresa em andamento, sociedade, clientes, contratos, vendas.",
+  "termos": [
+   "negocio*",
+   "empresa",
+   "sociedade",
+   "socio*",
+   "socia",
+   "cliente*",
+   "venda*",
+   "vender",
+   "contrato*",
+   "parceria comercial",
+   "loja"
+  ],
+  "tipos_frequentes": [
+   "prosperidade",
+   "decisao",
+   "falsidade"
+  ]
+ },
+ {
+  "id": "dinheiro",
+  "nome": "Dinheiro",
+  "familia": "material",
+  "descricao": "Finanças, ganhos, dívidas, gastos, empréstimos.",
+  "termos": [
+   "dinheiro",
+   "financ*",
+   "divid*",
+   "grana",
+   "emprestim*",
+   "ganhar",
+   "ganho*",
+   "renda",
+   "pagar",
+   "pagamento",
+   "receber",
+   "lucro",
+   "prosper*",
+   "pix"
+  ],
+  "tipos_frequentes": [
+   "prosperidade",
+   "conquista"
+  ]
+ },
+ {
+  "id": "patrimonio",
+  "nome": "Patrimônio",
+  "familia": "material",
+  "descricao": "Bens, imóveis, herança, carro, partilha.",
+  "termos": [
+   "patrimon*",
+   "imovel",
+   "imoveis",
+   "heranca",
+   "herdar",
+   "bens",
+   "terreno",
+   "apartamento",
+   "carro",
+   "partilha",
+   "inventario"
+  ],
+  "tipos_frequentes": [
+   "prosperidade",
+   "decisao"
+  ]
+ },
+ {
+  "id": "estudos",
+  "nome": "Estudos",
+  "familia": "pessoal",
+  "descricao": "Provas, cursos, faculdade, concursos (enquanto estudo), aprendizagem.",
+  "termos": [
+   "estud*",
+   "prova*",
+   "faculdade",
+   "curso*",
+   "escola",
+   "vestibular",
+   "enem",
+   "mestrado",
+   "doutorado",
+   "formatura",
+   "aprovad*",
+   "aprovacao"
+  ],
+  "tipos_frequentes": [
+   "conquista",
+   "decisao"
+  ]
+ },
+ {
+  "id": "juridico",
+  "nome": "Questões jurídicas",
+  "familia": "pratico",
+  "descricao": "Processos, ações, advogados, documentos legais — sem prever resultado judicial como fato.",
+  "termos": [
+   "process*",
+   "justica",
+   "juiz",
+   "juiza",
+   "advogad*",
+   "acao judicial",
+   "audiencia",
+   "pensao",
+   "guarda",
+   "tribunal",
+   "sentenca",
+   "juridic*",
+   "indenizac*"
+  ],
+  "tipos_frequentes": [
+   "conquista",
+   "decisao"
+  ]
+ },
+ {
+  "id": "mudanca-residencia",
+  "nome": "Mudança de residência",
+  "familia": "pratico",
+  "descricao": "Mudar de casa, de cidade, aluguel, compra de imóvel para morar.",
+  "termos": [
+   "mudar de casa",
+   "mudanca de casa",
+   "mudar de cidade",
+   "me mudar",
+   "mudanca",
+   "morar",
+   "aluguel",
+   "alugar",
+   "nova casa",
+   "casa nova",
+   "apartamento novo",
+   "mudar de estado"
+  ],
+  "tipos_frequentes": [
+   "decisao",
+   "caminho"
+  ]
+ },
+ {
+  "id": "viagens",
+  "nome": "Viagens",
+  "familia": "pratico",
+  "descricao": "Viagens, intercâmbio, morar fora.",
+  "termos": [
+   "viag*",
+   "viajar",
+   "intercambio",
+   "exterior",
+   "morar fora",
+   "passagem",
+   "ferias",
+   "turismo"
+  ],
+  "tipos_frequentes": [
+   "decisao",
+   "conquista"
+  ]
+ },
+ {
+  "id": "protecao",
+  "nome": "Proteção espiritual simbólica",
+  "familia": "espiritual",
+  "descricao": "Pedido de proteção, sensação de carga, inveja espiritual — na linguagem da tradição.",
+  "termos": [
+   "protec*",
+   "proteger",
+   "protegid*",
+   "olho gordo",
+   "mau olhado",
+   "inveja",
+   "carga",
+   "energia negativa",
+   "energias negativas",
+   "demanda",
+   "quebranto"
+  ],
+  "tipos_frequentes": [
+   "interferencia-espiritual",
+   "inveja"
+  ]
+ },
+ {
+  "id": "espiritualidade",
+  "nome": "Espiritualidade",
+  "familia": "espiritual",
+  "descricao": "Caminho espiritual, mediunidade, guias, terreiro, fé, trabalhos espirituais.",
+  "termos": [
+   "espirit*",
+   "mediun*",
+   "guia*",
+   "entidade*",
+   "orixa*",
+   "terreiro",
+   "umbanda",
+   "quimbanda",
+   "pombagira",
+   "pomba gira",
+   "exu",
+   "macumba",
+   "trabalho espiritual",
+   "feitic*",
+   "magia",
+   "amarrac*",
+   "fe",
+   "ancestra*",
+   "maria padilha"
+  ],
+  "tipos_frequentes": [
+   "interferencia-espiritual",
+   "caminho"
+  ]
+ },
+ {
+  "id": "autoconhecimento",
+  "nome": "Autoconhecimento",
+  "familia": "pessoal",
+  "descricao": "Quem sou, o que sinto, padrões próprios.",
+  "termos": [
+   "autoconhec*",
+   "quem eu sou",
+   "me conhecer",
+   "eu mesma",
+   "eu mesmo",
+   "minha essencia",
+   "meus padroes",
+   "por que eu sempre"
+  ],
+  "tipos_frequentes": [
+   "causa",
+   "caminho"
+  ]
+ },
+ {
+  "id": "desenvolvimento-pessoal",
+  "nome": "Desenvolvimento pessoal",
+  "familia": "pessoal",
+  "descricao": "Crescimento, autoestima, força, superação.",
+  "termos": [
+   "desenvolviment*",
+   "crescer",
+   "crescimento",
+   "autoestima",
+   "amor proprio",
+   "superar",
+   "superacao",
+   "evoluir",
+   "evolucao",
+   "forca",
+   "confianca em mim"
+  ],
+  "tipos_frequentes": [
+   "caminho",
+   "orientacao"
+  ]
+ },
+ {
+  "id": "decisoes",
+  "nome": "Tomada de decisões",
+  "familia": "pessoal",
+  "descricao": "Escolha entre caminhos, aceitar ou recusar, agir ou esperar.",
+  "termos": [
+   "devo",
+   "decid*",
+   "decisao",
+   "escolh*",
+   "aceitar",
+   "aceito",
+   "recusar",
+   "vale a pena",
+   "ou nao",
+   "qual caminho",
+   "fico ou",
+   "vou ou"
+  ],
+  "tipos_frequentes": [
+   "decisao",
+   "caminho"
+  ]
+ },
+ {
+  "id": "orientacao-geral",
+  "nome": "Orientação geral",
+  "familia": "geral",
+  "descricao": "Panorama do momento, quando não há assunto específico.",
+  "termos": [
+   "minha vida",
+   "momento",
+   "geral",
+   "panorama",
+   "o que vem",
+   "proximos meses",
+   "proximo ano",
+   "futuro",
+   "o que preciso saber"
+  ],
+  "tipos_frequentes": [
+   "orientacao",
+   "caminho"
+  ]
+ }
+]

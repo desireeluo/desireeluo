@@ -1,7 +1,0 @@
-{
-  "id": "marselha",
-  "nome": "Tarô de Marselha",
-  "total_cartas": 78,
-  "gramatica": "marselha",
-  "lacunas": ["descricao", "historia", "metodo_de_leitura", "invertidas"]
-}

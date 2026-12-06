@@ -1,21 +1,19 @@
-/**
- * npm run validate          → valida esquema + referências (erros quebram o build)
- * npm run audit:sources     → idem em modo estrito (completude e avisos também viram erro)
- */
+/** npm run validate (erros quebram) · npm run audit:sources (modo estrito: completude também quebra) */
 import { lerArquivosDaBase } from "../src/kb/disco";
 import { validarBase } from "../src/kb/validar";
 
 const strict = process.argv.includes("--strict");
-const rel = validarBase(lerArquivosDaBase(), { strict });
-
-const erros = rel.problemas.filter((p) => p.nivel === "erro");
-const avisos = rel.problemas.filter((p) => p.nivel === "aviso");
-for (const p of [...erros, ...avisos]) console.log(`${p.nivel === "erro" ? "✗" : "!"} [${p.arquivo}] ${p.mensagem}`);
+const { ok, problemas, base } = validarBase(lerArquivosDaBase(), { strict });
+const erros = problemas.filter((p) => p.nivel === "erro");
+const avisos = problemas.filter((p) => p.nivel === "aviso");
+const mostrar = process.argv.includes("--todos") ? avisos : avisos.slice(0, 25);
+for (const p of [...erros, ...mostrar]) console.log(`${p.nivel === "erro" ? "✗" : "!"} [${p.arquivo}] ${p.mensagem}`);
+if (avisos.length > mostrar.length) console.log(`! … mais ${avisos.length - mostrar.length} avisos (use --todos)`);
 console.log(
-  `\nBase: ${rel.estatisticas.fontes} fontes · cartas ${JSON.stringify(rel.estatisticas.cartas)} · ` +
-    `${rel.estatisticas.tiragens} tiragens · ${rel.estatisticas.combinacoes} combinações · ` +
-    `${rel.estatisticas.tecnicas} técnicas · ${rel.estatisticas.espiritual} entradas espirituais · ` +
-    `${rel.estatisticas.citacoes} citações`,
+  `\nBase MP: ${base.fontes.size} fontes · ${base.cartas.size}/36 fichas · ${base.ambitos.size}/30 âmbitos · ` +
+    `${base.metodos.size} métodos · ${base.pares.size}/630 pares curados · ${base.triades.length} regras de tríade · ` +
+    `${base.oracoes.length} orações · ${base.praticas.length} práticas · ${base.frases.length} modelos de frase · ` +
+    `${base.espiritual.length} entradas espirituais`,
 );
 console.log(`${erros.length} erro(s), ${avisos.length} aviso(s)${strict ? " [modo estrito]" : ""}`);
-process.exit(rel.ok ? 0 : 1);
+process.exit(ok ? 0 : 1);

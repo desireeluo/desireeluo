@@ -1,25 +1,38 @@
-import type { Baralho } from "../schema/baralho";
-import type { Carta } from "../schema/carta";
-import type { Combinacao, Tecnica } from "../schema/combinacao";
-import type { DeckId } from "../schema/comum";
 import type { EntradaEspiritual } from "../schema/espiritual";
 import type { Source } from "../schema/fonte";
-import type { LexicoTemas } from "../schema/lexico";
-import type { Tiragem } from "../schema/tiragem";
+import type { Ambito } from "../schema/mp/base";
+import type { BaralhoMP } from "../schema/mp/baralho";
+import type { CartaMP } from "../schema/mp/carta";
+import type { ModeloFrase, Oracao, Pratica } from "../schema/mp/devocional";
+import type { AmbitoInfo, Metodo, Par, RegraTriade } from "../schema/mp/regras";
 
 /** Conteúdo bruto lido dos arquivos (antes da validação). Chave = caminho relativo a kb/. */
 export type ArquivosBrutos = Record<string, unknown>;
 
-export interface BaseDeConhecimento {
+export interface BaseMP {
   fontes: Map<string, Source>;
-  baralhos: Map<DeckId, Baralho>;
-  cartas: Map<string, Carta>;
-  cartasPorBaralho: Map<DeckId, Carta[]>;
-  combinacoes: Combinacao[];
-  tecnicas: Tecnica[];
-  tiragens: Map<string, Tiragem>;
+  baralho: BaralhoMP | null;
+  cartas: Map<string, CartaMP>;
+  ambitos: Map<Ambito, AmbitoInfo>;
+  metodos: Map<string, Metodo>;
+  /** chave "mp-AA|mp-BB" com AA < BB */
+  pares: Map<string, Par>;
+  triades: RegraTriade[];
+  oracoes: Oracao[];
+  praticas: Pratica[];
+  frases: ModeloFrase[];
   espiritual: EntradaEspiritual[];
-  lexico: LexicoTemas | null;
+  lexico: LexicoPerguntas | null;
+}
+
+/** kb/mp/lexico-perguntas.json — ferramenta de software para entender a pergunta (sem fonte). */
+export interface LexicoPerguntas {
+  versao: 1;
+  tipos: { tipo: string; padroes: string[] }[];
+  pessoas: { referencia: string; padroes: string[] }[];
+  periodos: { periodo: string; padroes: string[] }[];
+  sensiveis: { assunto: string; padroes: string[] }[];
+  crise: string[];
 }
 
 export interface Problema {
@@ -31,14 +44,7 @@ export interface Problema {
 export interface RelatorioValidacao {
   ok: boolean;
   problemas: Problema[];
-  base: BaseDeConhecimento;
-  estatisticas: {
-    fontes: number;
-    cartas: Record<string, number>;
-    tiragens: number;
-    combinacoes: number;
-    tecnicas: number;
-    espiritual: number;
-    citacoes: number;
-  };
+  base: BaseMP;
 }
+
+export const chavePar = (a: string, b: string) => (a < b ? `${a}|${b}` : `${b}|${a}`);

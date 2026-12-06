@@ -1,229 +1,183 @@
-import type { z } from "zod";
-import { BaralhoSchema } from "../schema/baralho";
-import { CartaFileSchema, type Carta } from "../schema/carta";
-import { CombinacaoSchema, TecnicaSchema } from "../schema/combinacao";
-import { normalizarCitacao, type Citacao, type DeckId } from "../schema/comum";
+import { z } from "zod";
+import { normalizarCitacao, type Citacao } from "../schema/comum";
 import { EspiritualFileSchema } from "../schema/espiritual";
 import { SourceFileSchema } from "../schema/fonte";
-import { LexicoTemasSchema } from "../schema/lexico";
-import { TiragemSchema } from "../schema/tiragem";
-import type { ArquivosBrutos, BaseDeConhecimento, Problema, RelatorioValidacao } from "./tipos";
+import { AmbitoSchema, AMBITOS } from "../schema/mp/base";
+import { BaralhoMPSchema } from "../schema/mp/baralho";
+import { CartaMPSchema } from "../schema/mp/carta";
+import { ModeloFraseSchema, OracaoSchema, PraticaSchema } from "../schema/mp/devocional";
+import { AmbitoInfoSchema, MetodoSchema, ParSchema, RegraTriadeSchema } from "../schema/mp/regras";
+import { chavePar, type ArquivosBrutos, type BaseMP, type LexicoPerguntas, type Problema, type RelatorioValidacao } from "./tipos";
+
+const LexicoSchema = z
+  .object({
+    versao: z.literal(1),
+    tipos: z.array(z.object({ tipo: z.string(), padroes: z.array(z.string().min(2)).min(1) })),
+    pessoas: z.array(z.object({ referencia: z.string(), padroes: z.array(z.string().min(2)).min(1) })),
+    periodos: z.array(z.object({ periodo: z.string(), padroes: z.array(z.string().min(2)).min(1) })),
+    sensiveis: z.array(z.object({ assunto: z.string(), padroes: z.array(z.string().min(2)).min(1) })),
+    crise: z.array(z.string().min(2)).min(1),
+  })
+  .strict();
 
 /**
- * Valida a base inteira a partir dos arquivos brutos (mapa caminho → JSON).
- * Funciona igual no Node (scripts/testes) e no navegador.
+ * Valida a base do Baralho de Maria Padilha (Node e navegador).
  *
- * Layout esperado (caminhos relativos a kb/):
- *   sources/<PREFIXO>.json            Source[]
- *   decks/<deck>/deck.json            Baralho
- *   decks/<deck>/cards.json           Carta[]
- *   decks/<deck>/combinations.json    Combinacao[]
- *   decks/<deck>/techniques.json      Tecnica[]
- *   spreads/<id>.json                 Tiragem
- *   espiritual/<arquivo>.json         EntradaEspiritual[]
- *   lexico/temas.json                 LexicoTemas
+ * Layout (relativo a kb/):
+ *   sources/<P>.json · mp/baralho.json · mp/cartas/mp-NN.json · mp/ambitos.json · mp/lexico-perguntas.json
+ *   mp/metodos/<id>.json · mp/pares/mp-NN.json (pares cujo menor número é NN) · mp/regras/triades.json
+ *   mp/oracoes/*.json · mp/praticas/*.json · mp/frases/*.json · espiritual/*.json
  *
- * strict = true: lacunas de completude também viram erro (baralho com menos cartas que o total,
- * fonte sem data de acesso, fonte nunca citada).
+ * strict: completude também vira erro (36 cartas, 30 âmbitos em cada carta…).
  */
 export function validarBase(arquivos: ArquivosBrutos, opcoes: { strict?: boolean } = {}): RelatorioValidacao {
   const strict = opcoes.strict ?? false;
   const problemas: Problema[] = [];
   const erro = (arquivo: string, mensagem: string) => problemas.push({ nivel: "erro", arquivo, mensagem });
-  const aviso = (arquivo: string, mensagem: string) =>
-    problemas.push({ nivel: strict ? "erro" : "aviso", arquivo, mensagem });
+  const completude = (arquivo: string, mensagem: string) => problemas.push({ nivel: strict ? "erro" : "aviso", arquivo, mensagem });
 
-  const base: BaseDeConhecimento = {
-    fontes: new Map(),
-    baralhos: new Map(),
-    cartas: new Map(),
-    cartasPorBaralho: new Map(),
-    combinacoes: [],
-    tecnicas: [],
-    tiragens: new Map(),
-    espiritual: [],
-    lexico: null,
+  const base: BaseMP = {
+    fontes: new Map(), baralho: null, cartas: new Map(), ambitos: new Map(), metodos: new Map(), pares: new Map(),
+    triades: [], oracoes: [], praticas: [], frases: [], espiritual: [], lexico: null,
   };
 
   function parse<S extends z.ZodType>(schema: S, arquivo: string, dado: unknown): z.infer<S> | null {
     const r = schema.safeParse(dado);
     if (!r.success) {
-      for (const issue of r.error.issues.slice(0, 20)) {
-        erro(arquivo, `${issue.path.join(".") || "(raiz)"}: ${issue.message}`);
-      }
-      if (r.error.issues.length > 20) erro(arquivo, `… e mais ${r.error.issues.length - 20} problemas`);
+      for (const issue of r.error.issues.slice(0, 15)) erro(arquivo, `${issue.path.join(".") || "(raiz)"}: ${issue.message}`);
+      if (r.error.issues.length > 15) erro(arquivo, `… e mais ${r.error.issues.length - 15} problemas`);
       return null;
     }
     return r.data;
   }
+  function lista<S extends z.ZodType>(schema: S, arquivo: string, dado: unknown): z.infer<S>[] {
+    if (!Array.isArray(dado)) {
+      erro(arquivo, "deve ser uma lista");
+      return [];
+    }
+    return dado.map((item, i) => parse(schema, `${arquivo}[${i}]`, item)).filter((x): x is z.infer<S> => x !== null);
+  }
 
   const caminhos = Object.keys(arquivos).sort();
-  const citacoesPorArquivo = new Map<string, Citacao[]>();
+  const de = (prefixo: string) => caminhos.filter((c) => c.startsWith(prefixo));
 
-  // 1) Fontes
-  for (const caminho of caminhos.filter((c) => c.startsWith("sources/"))) {
-    const prefixo = caminho.replace(/^sources\//, "").replace(/\.json$/, "");
-    const lista = parse(SourceFileSchema, caminho, arquivos[caminho]);
-    if (!lista) continue;
-    for (const f of lista) {
-      if (!f.id.startsWith(`${prefixo}-`)) erro(caminho, `fonte ${f.id} está no arquivo do prefixo ${prefixo}`);
-      if (base.fontes.has(f.id)) erro(caminho, `fonte duplicada: ${f.id}`);
-      if (f.tipo === "site" && !f.url) erro(caminho, `fonte ${f.id} é site mas não tem url`);
-      if (f.url && !f.acessado_em) aviso(caminho, `fonte ${f.id} tem url mas não tem acessado_em`);
+  // Repositório público: conteúdo do manual (obra protegida) nunca pode estar em kb/.
+  for (const c of caminhos) {
+    if (c.startsWith("sources/")) continue;
+    if (JSON.stringify(arquivos[c]).includes('"natureza":"manual"')) {
+      erro(c, 'conteúdo com natureza "manual" no repositório — o manual só pode existir na camada privada importada');
+    }
+  }
+
+  // Fontes
+  for (const c of de("sources/")) {
+    const prefixo = c.replace(/^sources\//, "").replace(/\.json$/, "");
+    for (const f of parse(SourceFileSchema, c, arquivos[c]) ?? []) {
+      if (!f.id.startsWith(`${prefixo}-`)) erro(c, `fonte ${f.id} no arquivo do prefixo ${prefixo}`);
+      if (base.fontes.has(f.id)) erro(c, `fonte duplicada: ${f.id}`);
+      if (f.tipo === "site" && !f.url) erro(c, `fonte ${f.id} é site mas não tem url`);
+      if (f.url && !f.acessado_em) completude(c, `fonte ${f.id} sem acessado_em`);
       base.fontes.set(f.id, f);
     }
   }
-  // URLs repetidas entre fontes (provável cadastro duplicado por agentes em paralelo)
-  const porUrl = new Map<string, string[]>();
-  for (const f of base.fontes.values()) {
-    if (!f.url) continue;
-    const k = f.url.replace(/\/$/, "").toLowerCase();
-    porUrl.set(k, [...(porUrl.get(k) ?? []), f.id]);
-  }
-  for (const [url, ids] of porUrl) if (ids.length > 1) aviso("sources/", `mesma url em ${ids.join(", ")}: ${url}`);
 
-  // 2) Baralhos e cartas
-  for (const caminho of caminhos.filter((c) => /^decks\/[^/]+\/deck\.json$/.test(c))) {
-    const b = parse(BaralhoSchema, caminho, arquivos[caminho]);
-    if (!b) continue;
-    const pasta = caminho.split("/")[1];
-    if (pasta !== b.id) erro(caminho, `id '${b.id}' diferente da pasta '${pasta}'`);
-    base.baralhos.set(b.id, b);
-    citacoesPorArquivo.set(caminho, coletarCitacoes(b));
-  }
-  for (const caminho of caminhos.filter((c) => /^decks\/[^/]+\/cards\.json$/.test(c))) {
-    const pasta = caminho.split("/")[1] as DeckId;
-    const cartas = parse(CartaFileSchema, caminho, arquivos[caminho]);
-    if (!cartas) continue;
-    const baralho = base.baralhos.get(pasta);
-    if (!baralho) erro(caminho, `cartas sem deck.json correspondente em decks/${pasta}/`);
-    const ordens = new Set<number>();
-    for (const c of cartas) {
-      if (c.baralho !== pasta) erro(caminho, `carta ${c.id} declara baralho '${c.baralho}' na pasta '${pasta}'`);
-      if (base.cartas.has(c.id)) erro(caminho, `carta duplicada: ${c.id}`);
-      if (ordens.has(c.ordem)) erro(caminho, `ordem repetida: ${c.ordem} (${c.id})`);
-      if (baralho && c.ordem > baralho.total_cartas) erro(caminho, `ordem ${c.ordem} > total_cartas ${baralho.total_cartas}`);
-      ordens.add(c.ordem);
-      base.cartas.set(c.id, c);
-    }
-    const ordenadas = [...cartas].sort((a, b) => a.ordem - b.ordem);
-    base.cartasPorBaralho.set(pasta, ordenadas);
-    if (baralho && cartas.length !== baralho.total_cartas) {
-      aviso(caminho, `${cartas.length} de ${baralho.total_cartas} cartas cadastradas`);
-    }
-    citacoesPorArquivo.set(caminho, coletarCitacoes(cartas));
-  }
+  // Baralho
+  if (arquivos["mp/baralho.json"] !== undefined) base.baralho = parse(BaralhoMPSchema, "mp/baralho.json", arquivos["mp/baralho.json"]);
+  else erro("mp/baralho.json", "arquivo obrigatório ausente");
+  const nomes = new Map(base.baralho?.cartas.map((c) => [c.id, c.nome]) ?? []);
 
-  // 3) Combinações e técnicas
-  for (const caminho of caminhos.filter((c) => /^decks\/[^/]+\/combinations\.json$/.test(c))) {
-    const lista = arquivos[caminho];
-    if (!Array.isArray(lista)) {
-      erro(caminho, "deve ser uma lista");
-      continue;
-    }
-    lista.forEach((item, i) => {
-      const comb = parse(CombinacaoSchema, `${caminho}[${i}]`, item);
-      if (!comb) return;
-      for (const id of comb.cartas) {
-        const carta = base.cartas.get(id);
-        if (!carta) erro(`${caminho}[${i}]`, `carta inexistente: ${id}`);
-        else if (carta.baralho !== comb.baralho) erro(`${caminho}[${i}]`, `carta ${id} não é do baralho ${comb.baralho}`);
-      }
-      base.combinacoes.push(comb);
-    });
-    citacoesPorArquivo.set(caminho, coletarCitacoes(lista));
+  // Cartas
+  for (const c of de("mp/cartas/")) {
+    const carta = parse(CartaMPSchema, c, arquivos[c]);
+    if (!carta) continue;
+    if (c !== `mp/cartas/${carta.id}.json`) erro(c, `arquivo deve se chamar ${carta.id}.json`);
+    if (nomes.get(carta.id) !== carta.nome) erro(c, `nome "${carta.nome}" difere da lista oficial ("${nomes.get(carta.id)}")`);
+    for (const a of AMBITOS) if (carta.ambitos[a].length === 0) completude(c, `âmbito "${a}" vazio`);
+    for (const p of ["1", "2", "3", "4", "5", "6", "7", "8", "9"]) if ((carta.posicoes[p] ?? []).length === 0) completude(c, `posição ${p} vazia`);
+    base.cartas.set(carta.id, carta);
   }
-  for (const caminho of caminhos.filter((c) => /^decks\/[^/]+\/techniques\.json$/.test(c))) {
-    const lista = arquivos[caminho];
-    if (!Array.isArray(lista)) {
-      erro(caminho, "deve ser uma lista");
-      continue;
+  if (base.cartas.size !== 36) completude("mp/cartas/", `${base.cartas.size} de 36 fichas`);
+
+  // Âmbitos e léxico
+  if (arquivos["mp/ambitos.json"] !== undefined) {
+    for (const a of lista(AmbitoInfoSchema, "mp/ambitos.json", arquivos["mp/ambitos.json"])) {
+      if (base.ambitos.has(a.id)) erro("mp/ambitos.json", `âmbito duplicado: ${a.id}`);
+      base.ambitos.set(a.id, a);
     }
-    lista.forEach((item, i) => {
-      const t = parse(TecnicaSchema, `${caminho}[${i}]`, item);
-      if (t) base.tecnicas.push(t);
-    });
-    citacoesPorArquivo.set(caminho, coletarCitacoes(lista));
+    for (const a of AmbitoSchema.options) if (!base.ambitos.has(a)) completude("mp/ambitos.json", `âmbito ausente: ${a}`);
+  } else completude("mp/ambitos.json", "arquivo ausente");
+  if (arquivos["mp/lexico-perguntas.json"] !== undefined) {
+    base.lexico = parse(LexicoSchema, "mp/lexico-perguntas.json", arquivos["mp/lexico-perguntas.json"]) as LexicoPerguntas | null;
+  } else completude("mp/lexico-perguntas.json", "arquivo ausente");
+
+  // Métodos
+  for (const c of de("mp/metodos/")) {
+    const m = parse(MetodoSchema, c, arquivos[c]);
+    if (!m) continue;
+    if (c !== `mp/metodos/${m.id}.json`) erro(c, `arquivo deve se chamar ${m.id}.json`);
+    const pos = new Set(m.posicoes.map((p) => p.posicao));
+    if (pos.size !== 9) erro(c, "posições devem ser 1..9 sem repetição");
+    if ((m.estatuto === "documentado" || m.estatuto === "adaptacao") && m.fontes.length === 0) erro(c, `método "${m.estatuto}" exige fontes`);
+    base.metodos.set(m.id, m);
   }
 
-  // 4) Tiragens
-  for (const caminho of caminhos.filter((c) => c.startsWith("spreads/"))) {
-    const t = parse(TiragemSchema, caminho, arquivos[caminho]);
-    if (!t) continue;
-    if (base.tiragens.has(t.id)) erro(caminho, `tiragem duplicada: ${t.id}`);
-    const nomeArquivo = caminho.replace(/^spreads\//, "").replace(/\.json$/, "");
-    if (nomeArquivo !== t.id) erro(caminho, `id '${t.id}' diferente do nome do arquivo`);
-    if (t.origem !== "fonte") erro(caminho, "tiragens da base têm origem 'fonte' (as da usuária ficam na camada pessoal)");
-    base.tiragens.set(t.id, t);
-    citacoesPorArquivo.set(caminho, coletarCitacoes(t));
-  }
-
-  // 5) Espiritual
-  for (const caminho of caminhos.filter((c) => c.startsWith("espiritual/"))) {
-    const lista = parse(EspiritualFileSchema, caminho, arquivos[caminho]);
-    if (!lista) continue;
-    for (const e of lista) {
-      if (base.espiritual.some((x) => x.id === e.id)) erro(caminho, `entrada duplicada: ${e.id}`);
-      for (const id of e.relacionado.cartas) if (!base.cartas.has(id)) erro(caminho, `${e.id}: carta inexistente ${id}`);
-      if (e.texto_integral) {
-        for (const c of e.texto_integral.fontes) {
-          const f = base.fontes.get(normalizarCitacao(c).fonte);
-          if (f && f.licenca === "protegido") {
-            erro(caminho, `${e.id}: texto integral apoiado em fonte protegida (${f.id}); use 'referencias'`);
-          }
-        }
-      }
-      base.espiritual.push(e);
-    }
-    citacoesPorArquivo.set(caminho, coletarCitacoes(lista));
-  }
-
-  // 6) Léxico
-  if ("lexico/temas.json" in arquivos) {
-    base.lexico = parse(LexicoTemasSchema, "lexico/temas.json", arquivos["lexico/temas.json"]);
-  }
-
-  // 7) Referências de fonte
-  const citadas = new Set<string>();
-  let totalCitacoes = 0;
-  for (const [arquivo, citacoes] of citacoesPorArquivo) {
-    for (const c of citacoes) {
-      totalCitacoes++;
-      const { fonte } = normalizarCitacao(c);
-      citadas.add(fonte);
-      if (!base.fontes.has(fonte)) erro(arquivo, `fonte citada não cadastrada: ${fonte}`);
-    }
-  }
-  for (const id of base.fontes.keys()) {
-    if (!citadas.has(id) && citacoesPorArquivo.size > 0) {
-      problemas.push({ nivel: "aviso", arquivo: "sources/", mensagem: `fonte nunca citada na base: ${id}` });
+  // Pares
+  for (const c of de("mp/pares/")) {
+    const dono = c.replace(/^mp\/pares\//, "").replace(/\.json$/, "");
+    for (const p of lista(ParSchema, c, arquivos[c])) {
+      if (p.cartas[0] !== dono) erro(c, `par ${p.cartas.join("+")} está no arquivo de ${dono}`);
+      const k = chavePar(p.cartas[0], p.cartas[1]);
+      if (base.pares.has(k)) erro(c, `par duplicado: ${k}`);
+      base.pares.set(k, p);
     }
   }
 
-  // 8) Citação literal longa de obra protegida
-  for (const [arquivo, trechos] of trechosLiterais(arquivos)) {
-    for (const t of trechos) {
-      const protegida = t.fontes.some((c) => base.fontes.get(normalizarCitacao(c).fonte)?.licenca === "protegido");
-      if (protegida && contarPalavras(t.texto) > 40) {
-        erro(arquivo, `citação literal de obra protegida com ${contarPalavras(t.texto)} palavras (máx. 40): "${t.texto.slice(0, 60)}…"`);
-      }
+  // Regras, devocional, frases, espiritual
+  if (arquivos["mp/regras/triades.json"] !== undefined) base.triades = lista(RegraTriadeSchema, "mp/regras/triades.json", arquivos["mp/regras/triades.json"]);
+  for (const c of de("mp/oracoes/")) base.oracoes.push(...lista(OracaoSchema, c, arquivos[c]));
+  for (const c of de("mp/praticas/")) base.praticas.push(...lista(PraticaSchema, c, arquivos[c]));
+  for (const c of de("mp/frases/")) base.frases.push(...lista(ModeloFraseSchema, c, arquivos[c]));
+  for (const c of de("espiritual/")) base.espiritual.push(...(parse(EspiritualFileSchema, c, arquivos[c]) ?? []));
+  idsUnicos(base.oracoes, "mp/oracoes/", erro);
+  idsUnicos(base.praticas, "mp/praticas/", erro);
+  idsUnicos(base.frases, "mp/frases/", erro);
+  idsUnicos(base.espiritual, "espiritual/", erro);
+  for (const p of base.praticas) {
+    if (p.oracao_opcional && !base.oracoes.some((o) => o.id === p.oracao_opcional)) erro("mp/praticas/", `${p.id}: oração inexistente ${p.oracao_opcional}`);
+  }
+
+  // Referências de fonte em todo o conteúdo
+  for (const c of caminhos) {
+    if (c.startsWith("sources/")) continue;
+    for (const cit of coletarCitacoes(arquivos[c])) {
+      const id = normalizarCitacao(cit).fonte;
+      if (!base.fontes.has(id)) erro(c, `fonte citada não cadastrada: ${id}`);
+    }
+  }
+  // Texto integral de oração/entrada espiritual apoiado em fonte protegida
+  for (const o of base.oracoes) {
+    if (o.natureza === "tradicional" && o.fontes.some((f) => base.fontes.get(normalizarCitacao(f).fonte)?.licenca === "protegido")) {
+      completude("mp/oracoes/", `${o.id}: oração tradicional transcrita de fonte protegida — confirmar que o texto é tradicional/anônimo`);
+    }
+  }
+  for (const e of base.espiritual) {
+    if (e.texto_integral?.fontes.some((f) => base.fontes.get(normalizarCitacao(f).fonte)?.licenca === "protegido")) {
+      erro("espiritual/", `${e.id}: texto integral apoiado em fonte protegida (use 'referencias')`);
     }
   }
 
-  const estatisticas = {
-    fontes: base.fontes.size,
-    cartas: Object.fromEntries([...base.cartasPorBaralho].map(([k, v]) => [k, v.length])),
-    tiragens: base.tiragens.size,
-    combinacoes: base.combinacoes.length,
-    tecnicas: base.tecnicas.length,
-    espiritual: base.espiritual.length,
-    citacoes: totalCitacoes,
-  };
-
-  return { ok: !problemas.some((p) => p.nivel === "erro"), problemas, base, estatisticas };
+  return { ok: !problemas.some((p) => p.nivel === "erro"), problemas, base };
 }
 
-/** Percorre qualquer objeto e devolve todas as citações (valores de chaves `fontes`). */
+function idsUnicos(itens: { id: string }[], arquivo: string, erro: (a: string, m: string) => void) {
+  const vistos = new Set<string>();
+  for (const i of itens) {
+    if (vistos.has(i.id)) erro(arquivo, `id duplicado: ${i.id}`);
+    vistos.add(i.id);
+  }
+}
+
+/** Todas as citações (valores de chaves `fontes`) de um objeto. */
 export function coletarCitacoes(obj: unknown): Citacao[] {
   const out: Citacao[] = [];
   const visitar = (v: unknown) => {
@@ -237,46 +191,4 @@ export function coletarCitacoes(obj: unknown): Citacao[] {
   };
   visitar(obj);
   return out;
-}
-
-function trechosLiterais(arquivos: ArquivosBrutos): Map<string, { texto: string; fontes: Citacao[] }[]> {
-  const out = new Map<string, { texto: string; fontes: Citacao[] }[]>();
-  for (const [arquivo, dado] of Object.entries(arquivos)) {
-    const lista: { texto: string; fontes: Citacao[] }[] = [];
-    const visitar = (v: unknown) => {
-      if (Array.isArray(v)) v.forEach(visitar);
-      else if (v && typeof v === "object") {
-        const o = v as Record<string, unknown>;
-        if (o.modo === "citacao" && typeof o.texto === "string" && Array.isArray(o.fontes)) {
-          lista.push({ texto: o.texto, fontes: o.fontes as Citacao[] });
-        }
-        Object.values(o).forEach(visitar);
-      }
-    };
-    visitar(dado);
-    if (lista.length) out.set(arquivo, lista);
-  }
-  return out;
-}
-
-function contarPalavras(s: string): number {
-  return s.trim().split(/\s+/).filter(Boolean).length;
-}
-
-/** Campos de completude esperados por carta → usados no relatório de lacunas. */
-export function lacunasDaCarta(c: Carta): string[] {
-  const faltando: string[] = [];
-  if (c.significado_geral.length === 0) faltando.push("significado_geral");
-  if (c.palavras_chave.length === 0) faltando.push("palavras_chave");
-  for (const tema of ["amor", "trabalho", "dinheiro", "saude", "espiritual"] as const) {
-    if (!c.temas[tema]?.length) faltando.push(`temas.${tema}`);
-  }
-  if (c.baralho === "lenormand") {
-    if (!c.carta_de_jogar) faltando.push("carta_de_jogar");
-    if (!c.lenormand?.como_nucleo.length) faltando.push("lenormand.como_nucleo");
-    if (!c.lenormand?.como_modificador.length) faltando.push("lenormand.como_modificador");
-    if (!c.lenormand?.como_casa.length) faltando.push("lenormand.como_casa");
-  }
-  if (c.descricao_imagem.length === 0) faltando.push("descricao_imagem");
-  return [...new Set([...faltando, ...c.lacunas])];
 }

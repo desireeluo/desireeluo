@@ -19,9 +19,7 @@ for (const [caminho, dado] of Object.entries(arquivos)) {
 
 const GRUPOS: Record<string, string> = {
   GER: "Geral (história das cartas, cartomancia)",
-  MP: "Baralho de Maria Padilha (edição Os Mistérios) e Maria Padilha",
-  LEN: "Petit Lenormand / Baralho Cigano",
-  MAR: "Tarô de Marselha",
+  MP: "Baralho de Maria Padilha (edição, cartas, métodos)",
   ESP: "Orações, rituais e tradições espirituais",
 };
 const ACESSO: Record<Source["acesso"], string> = {
