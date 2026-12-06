@@ -7,21 +7,90 @@ Confiabilidade: **A** = fonte primária/histórica ou acadêmica revisada · **B
 
 ## Geral (história das cartas, cartomancia)
 
-_Nenhuma fonte cadastrada ainda._
+| id | referência | conf. | licença | consulta | usos |
+|---|---|---|---|---|---|
+| GER-001 | usuária do app (cartomante). (2026). *Briefing do projeto ARCANA — orientações interpretativas da cartomante (usuária do app)* | C | licença desconhecida | lido na íntegra em 2026-12-06 | 0 |
 
-## Baralho de Maria Padilha (edição Os Mistérios) e Maria Padilha
+## Baralho de Maria Padilha (edição, cartas, métodos)
 
-_Nenhuma fonte cadastrada ainda._
-
-## Petit Lenormand / Baralho Cigano
-
-_Nenhuma fonte cadastrada ainda._
-
-## Tarô de Marselha
-
-_Nenhuma fonte cadastrada ainda._
+| id | referência | conf. | licença | consulta | usos |
+|---|---|---|---|---|---|
+| MP-001 | *Maria Padilha: Baralho de 36 Cartas \| Os Mistérios (página oficial do baralho, 'Maria Padilha — O Oráculo da Rainha')*. In: osmisterios.com.br. Os Mistérios <https://osmisterios.com.br/deck-maria-padilha.html> | C | protegido | lido na íntegra em 2026-12-06 | 2 |
+| MP-002 | *Imagens das 36 cartas do baralho Maria Padilha (edição Os Mistérios) — carrossel da página oficial, arquivos carta-01.webp a carta-36.webp*. Os Mistérios <https://osmisterios.com.br/assets/images/padilha/cartas-36/carta-01.webp> | A | protegido | lido na íntegra em 2026-12-06 | 36 |
+| MP-003 | *Baralho Oráculo Os Mistérios de Maria Padilha — página do produto na Loja Os Mistérios*. In: lojaosmisterios.com.br. Os Mistérios / Caminhos de Luz Artigos Religiosos <https://www.lojaosmisterios.com.br/baralhos-e-tarot/mariapadilha/> | C | protegido | lido na íntegra em 2026-12-06 | 0 |
+| MP-004 | *Curso Online do Baralho Maria Padilha — Os Mistérios (página do curso, Prof.ª Rhose de Souza 'Shuvanni')*. In: osmisterios.com.br. Os Mistérios <https://osmisterios.com.br/curso-maria-padilha.html> | C | protegido | lido na íntegra em 2026-12-06 | 0 |
+| MP-005 | *Os Mistérios — Explorar/Comparar os baralhos (hub de baralhos)*. In: osmisterios.com.br. Os Mistérios <https://osmisterios.com.br/hub-baralhos.html> | C | protegido | lido em parte em 2026-12-06 | 0 |
+| MP-006 | *Os Mistérios — página inicial ('Nossa história')*. In: osmisterios.com.br. Os Mistérios <https://osmisterios.com.br/> | C | protegido | lido na íntegra em 2026-12-06 | 0 |
+| MP-007 | *Os Mistérios — 'Nossa história' cap. 04/06 'Primeiro deck' (historia-04-maria-padilha.jpg)*. Os Mistérios <https://osmisterios.com.br/os-misterios-core/assets/images/history/historia-04-maria-padilha.jpg> | C | protegido | lido na íntegra em 2026-12-06 | 0 |
+| MP-008 | *Os Mistérios — Diários de estudo gratuitos (hub-diarios)*. In: osmisterios.com.br. Os Mistérios <https://osmisterios.com.br/hub-diarios.html> | C | protegido | lido na íntegra em 2026-12-06 | 0 |
+| MP-009 | *Os Mistérios — Livro 'Baralho Cigano: O Guia Definitivo' (página do livro)*. In: osmisterios.com.br. Os Mistérios <https://osmisterios.com.br/livro.html> | C | protegido | lido em parte em 2026-12-06 | 0 |
+| MP-010 | (2023). *Baralho de Maria Padilha Grátis — 3 cartas: passado, presente e futuro (Vida Tarot)*. In: gratis.vidatarot.com.br <https://gratis.vidatarot.com.br/baralho-de-maria-padilha-gratis/> | C | protegido | lido na íntegra em 2026-12-06 | 72 |
+| MP-011 | *Baralho de Maria Padilha: confira as mensagens das cartas para os 12 signos (Catraca Livre)*. In: catracalivre.com.br <https://catracalivre.com.br/noticias/baralho-de-maria-padilha-confira-as-mensagens-das-cartas-para-os-12-signos/> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 2 |
+| MP-012 | *maria padilha previsoes signos (Boca)*. In: boca.com.br <https://boca.com.br/cultura/maria-padilha-previsoes-signos> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-013 | *Segredos de Maria Padilha: O Baralho - 36 Cartas para Imprimir (Hotmart)*. In: hotmart.com <https://hotmart.com/pt-br/marketplace/produtos/segredos-de-maria-padilha-o-baralho/E96725691T> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-014 | Emelyn Chotté; Grazielle de Castro. *Os Mistérios de Padilha (Hotmart)*. In: hotmart.com <https://hotmart.com/pt-br/marketplace/produtos/os-misterios-de-padilha/L96215018Q> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-015 | *Curso do Baralho de Maria Padilha — Leitura Intuitiva e Oracular (Hotmart)*. In: hotmart.com <https://hotmart.com/pt-br/marketplace/produtos/baralho-de-maria-padilha-curso-completo-de-leitura-intuitiva-e-oracular/B105993793D> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-016 | *Mentoria - Baralho de pombogira por guiança de Maria Padilha das Almas (Hotmart)*. In: hotmart.com <https://hotmart.com/pt-br/marketplace/produtos/mentoria-formacao-iniciatica-ao-oraculo-de-maria-padilha-das-almas/U104818507U> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-017 | *O Legítimo Tarô da Maria Padilha 36 Cartas Plastificado e Manual em Portugues (oferta Shopee via Melhor ao Preço)*. In: melhoraopreco.com.br <https://melhoraopreco.com.br/ofertas/shopee/6646646> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-018 | Lucia Macedo (Samantha). *Segredos de Maria Padilha O Baralho (loja Destino e Tarô)*. In: destinoetaro.com.br <https://www.destinoetaro.com.br/segredos-de-maria-padilha-o-baralho_1> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-019 | Samantha (Lucia Macedo). *Baralho de Maria Padilha — página-índice do blog Destino e Tarô (Samantha, taróloga)*. In: samantha-tarologa.blogspot.com <https://samantha-tarologa.blogspot.com/p/baralho-da-maria-padilha.html> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 24 |
+| MP-020 | Samantha (Lucia Macedo). *Série 'Significado das Cartas de Maria Padilha' — blog Destino e Tarô (Samantha, taróloga), posts de 2021-08 a 2023-05*. In: samantha-tarologa.blogspot.com <https://samantha-tarologa.blogspot.com/2021/08/significado-das-cartas-do-baralho-de.html> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 44 |
+| MP-021 | Eliane Arthman. (2024). *Baralho Maria Padilha Série Ouro — Eliane Arthman (ficha na Amazon Brasil)*. ISBN 9786500999549 <https://www.amazon.com.br/Eliane-Arthman-Baralho-Maria-Padilha/dp/6500999541> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-022 | Eliane Arthman. *Baralho da Maria Padilha Série Ouro — Loja e Editora Pavão Branco*. ISBN 9786502126165 <https://pavaobranco.com.br/produto/baralho-da-maria-padilha-serie-ouro/> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-023 | Eliane Arthman. *BOX Baralho da Maria Padilha (Eliane Arthman) — Pavão Branco* <https://pavaobranco.com.br/produto/box-baralho-da-maria-padilha-eliane-arthman/> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-024 | (2021). *Baralho da Maria Padilha (Nova Edição) — Loja Simbólika* <https://loja.simbolika.com.br/baralho-da-maria-padilha-nova-edicao/> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-025 | (2019). *Baralho da Maria Padilha com borda chanfrada — Loja Simbólika*. ISBN 9788545510000 <https://loja.simbolika.com.br/baralho-da-maria-padilha-com-borda-chanfrada> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-026 | Eliane Arthman. (2021). **lançamento* Baralho Às Maria Padilha, By Eliane Arthman (Mercado Livre)*. ISBN 9788592483487 <https://produto.mercadolivre.com.br/MLB-1861600954-lancamento-baralho-s-maria-padilha-by-eliane-arthman-_JM> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-027 | *Baralho da Maria Padilha - Nova Edição (Ponto Frio)* <https://www.pontofrio.com.br/baralho-da-maria-padilha-nova-edicao/p/1539914600> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-028 | Eliane Arthman. *Baralho da Maria Padilha by Eliane Arthman (Americanas)* <https://www.americanas.com.br/produto/3670500194/baralho-da-maria-padilha-by-eliane-arthman> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-029 | Eliane Arthman. *Curso dos Baralhos de Eliane Arthman (Hotmart)*. In: hotmart.com <https://hotmart.com/product/curso-dos-baralhos-de-eliane-arthman/J25720753P> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-030 | Eliane Arthman. *Curso Online Baralho A Tábua dos Reis - Eliane Arthman (Hotmart)*. In: hotmart.com <https://hotmart.com/pt-br/marketplace/produtos/curso-online-baralho-a-tabua-dos-reis/O42312125F> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-031 | *Curso Baralho de Pombagira e Zé (Eliane Arthman) - Luana Di Maio Josy Ferreira (Hotmart)*. In: hotmart.com <https://hotmart.com/pt-br/marketplace/produtos/curso-baralho-de-pombagira-e-ze-eliane-arthman/V80164056V> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-032 | *Eliane Arthman — resultados de busca no Mercado Livre*. In: mercadolivre.com.br <https://lista.mercadolivre.com.br/eliane-arthman> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-033 | Carmem Romani Sunacai (Shuvani). (2020). *Guia Prático 'Baralho da Maria Padilha' (PDF, Universidade Carmem Romani Sunacai)*. In: carmemromanionline.com <https://carmemromanionline.com/wp-content/uploads/2020/07/Guia-Baralho-Maria-Padilha_FINAL.pdf> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-034 | *Baralho Olhos de Maria Padilha - Universidade Carmem Romani Sunacai (curso)*. In: carmemromanionline.com <https://carmemromanionline.com/cursos/baralho-olhos-de-maria-padilha/> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-035 | *O Mapa do Baralho de Maria Padilha (curso)*. In: mapademariapadilha.com <https://mapademariapadilha.com/> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| MP-036 | Samantha (Lucia Macedo). (2018). *Cartas do Destino: Baralho Comum: Método A Cruz Mística (blog Destino e Tarô, 2018)*. In: samantha-tarologa.blogspot.com <https://samantha-tarologa.blogspot.com/2018/01/cartas-do-destino-baralho-comum-metodo.html> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
 
 ## Orações, rituais e tradições espirituais
 
-_Nenhuma fonte cadastrada ainda._
+| id | referência | conf. | licença | consulta | usos |
+|---|---|---|---|---|---|
+| ESP-001 | *Pombajira*. In: Wikipédia em português <https://pt.wikipedia.org/wiki/Pombajira> | C | licença livre | lido na íntegra em 2026-12-06 | 0 |
+| ESP-002 | *Pomba Gira*. In: Wikipedia (English) <https://en.wikipedia.org/wiki/Pomba_Gira> | C | licença livre | lido na íntegra em 2026-12-06 | 0 |
+| ESP-003 | *María de Padilla*. In: Wikipedia (English) <https://en.wikipedia.org/wiki/Mar%C3%ADa_de_Padilla> | C | licença livre | lido na íntegra em 2026-12-06 | 0 |
+| ESP-004 | *Maria de Padilla*. In: Wikipédia em português <https://pt.wikipedia.org/wiki/Maria_de_Padilla> | C | licença livre | lido na íntegra em 2026-12-06 | 0 |
+| ESP-005 | *Sara Kali*. In: Wikipédia em português <https://pt.wikipedia.org/wiki/Sara_Kali> | C | licença livre | lido na íntegra em 2026-12-06 | 0 |
+| ESP-006 | *Saint Sarah*. In: Wikipedia (English) <https://en.wikipedia.org/wiki/Saint_Sarah> | C | licença livre | lido na íntegra em 2026-12-06 | 0 |
+| ESP-007 | *Dia Nacional do Cigano*. In: Wikipédia em português <https://pt.wikipedia.org/wiki/Dia_Nacional_do_Cigano> | C | licença livre | lido na íntegra em 2026-12-06 | 0 |
+| ESP-008 | *Ciganos na umbanda*. In: Wikipédia em português <https://pt.wikipedia.org/wiki/Ciganos_na_umbanda> | C | licença livre | lido na íntegra em 2026-12-06 | 0 |
+| ESP-009 | *Maria Padilha: ela é bonita, ela é mulher*. In: CartaCapital — blog Diálogos da Fé <https://cartacapital.com.br/blogs/dialogos-da-fe/maria-padilha-ela-e-bonita-ela-e-mulher> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-010 | Marlyse Meyer. (1993). *Maria Padilha e toda a sua quadrilha: de amante de um rei de Castela a pomba-gira de umbanda*. Duas Cidades | B | protegido | citado por outra fonte (não consultado) | 0 |
+| ESP-011 | Alexander Martins Vianna. (2022). *Os sagrados femininos da Pombagira nas encruzilhadas morfológicas de Maria Padilha*. In: Afro-Ásia, n. 66, p. 391-450 <https://www.redalyc.org/journal/770/77075112011/77075112011.pdf> | A | licença desconhecida | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-012 | Reginaldo Prandi. (1996). *Pombagira e as faces inconfessas do Brasil*. In: Herdeiras do axé: sociologia das religiões afro-brasileiras, p. 139-164. Hucitec | B | protegido | citado por outra fonte (não consultado) | 0 |
+| ESP-013 | Mariana Leal de Barros. (2013). *"Os deuses não ficarão escandalizados": ascendências e reminiscências de femininos subversivos no sagrado*. In: Revista Estudos Feministas, v. 21, n. 2, p. 509-534 <https://periodicos.ufsc.br/index.php/ref/article/view/31487> | A | licença desconhecida | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-014 | Marcia Contins. (1983). *O caso da pomba-gira: reflexões sobre crime, possessão e imagem feminina*. Universidade Federal do Rio de Janeiro, Museu Nacional, PPGAS (dissertação de mestrado) <http://hdl.handle.net/11422/14138> | A | protegido | lido em parte em 2026-12-06 | 0 |
+| ESP-015 | Juliana Fernandes Migowski. (2008). *Roms, Sinti e Calons: efeitos da mídia sobre a identidade dos chamados ciganos*. Universidade Federal do Rio de Janeiro, Escola de Comunicação (trabalho de conclusão de curso) <http://hdl.handle.net/11422/1846> | B | protegido | lido em parte em 2026-12-06 | 0 |
+| ESP-016 | Presidência da República (Brasil). (2006). *Decreto de 25 de maio de 2006 — Institui o Dia Nacional do Cigano* <https://www2.camara.leg.br/legin/fed/decret_sn/2006/decreto-36060-25-maio-2006-542513-publicacaooriginal-51558-pe.html> | A | domínio público | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-017 | *Sara la noire*. In: Wikipédia en français <https://fr.wikipedia.org/wiki/Sara_la_noire> | C | licença livre | lido na íntegra em 2026-12-06 | 0 |
+| ESP-018 | *Pèlerinage aux Saintes-Maries-de-la-Mer*. In: Wikipédia en français <https://fr.wikipedia.org/wiki/P%C3%A8lerinage_aux_Saintes-Maries-de-la-Mer> | C | licença livre | lido em parte em 2026-12-06 | 0 |
+| ESP-019 | *Quimbanda*. In: Wikipédia em português <https://pt.wikipedia.org/wiki/Quimbanda> | C | licença livre | lido na íntegra em 2026-12-06 | 0 |
+| ESP-020 | (2025). *24 de maio: marco histórico de luta dos povos ciganos no Brasil*. In: Agência Gov (EBC) <https://agenciagov.ebc.com.br/noticias/202505/24-de-maio-marco-historico-de-luta-dos-povos-ciganos-no-brasil> | B | licença desconhecida | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-021 | Kelly E. Hayes. (2011). *Holy Harlots: Femininity, Sexuality, and Black Magic in Brazil*. University of California Press <https://www.ucpress.edu/books/holy-harlots/paper> | B | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-022 | Marlyse Meyer. (1996). *Feitiços do amor*. In: Revista USP, n. 31, p. 104-111 <https://www.revistas.usp.br/revusp/article/download/25985/27716/30119> | A | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-023 | Laura de Mello e Souza. (1986). *O diabo e a Terra de Santa Cruz: feitiçaria e religiosidade popular no Brasil colonial*. Companhia das Letras | B | protegido | citado por outra fonte (não consultado) | 0 |
+| ESP-024 | Nereida Soares Martins da Silva; Carlos André Cavalcanti. (2014). *A feitiçaria moderna na América Portuguesa*. In: Religare, v. 11, n. 1, p. 107-131 <https://periodicos.ufpb.br/index.php/religare/article/view/22203> | A | licença desconhecida | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-025 | Prosper Mérimée. (1845). *Carmen*. Project Gutenberg (eBook #2465), trad. inglesa de Lady Mary Loyd <https://www.gutenberg.org/ebooks/2465> | A | domínio público | lido em parte em 2026-12-06 | 0 |
+| ESP-026 | (2011). *María Padilla, reina de la magia*. In: Revista Española de Antropología Americana, v. 41, n. 1 <https://revistas.ucm.es/index.php/REAA/article/view/REAA0101110293A> | A | licença livre | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-027 | Reginaldo Prandi. (2010). *Coração de Pombagira*. In: Esboços, v. 17, n. 23, p. 141-150 (DOI 10.5007/2175-7976.2010v17n23p141) <https://periodicos.ufsc.br/index.php/esbocos/article/view/2175-7976.2010v17n23p141> | A | licença desconhecida | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-028 | Genilson Leite da Silva. (2025). *"Diabo velho, eu vou cortar seu chifre, seu rabo e dar pra Exu comer": uma etnografia das Giras de Exu em espaços públicos do Rio de Janeiro*. In: Tese de doutorado, PPGAS/Museu Nacional/UFRJ <http://hdl.handle.net/11422/29713> | A | protegido | lido em parte em 2026-12-06 | 0 |
+| ESP-029 | Daniel Ribeiro Ferreira. (2024). *Encruzilhadas, resistência e utopia: perspectivas de uma justiça do povo da rua*. In: Trabalho de conclusão de curso (Direito), UFRJ <http://hdl.handle.net/11422/26818> | B | licença desconhecida | lido em parte em 2026-12-06 | 0 |
+| ESP-030 | Emerson Alessandro Giumbelli; Leonardo Oliveira de Almeida. (2021). *O enigma da quimbanda: exus, pombagiras e a busca por legitimidade religiosa no Rio Grande do Sul*. In: Revista de Antropologia (USP), v. 64, n. 2, e186652 <https://revistas.usp.br/ra/article/view/186652> | A | licença livre | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-031 | Juliana Barros Brant Carvalho; José Francisco Miguel Henriques Bairrão. (2019). *Umbanda e quimbanda: alternativa negra à moral branca*. In: Psicologia USP, v. 30, e180093 <https://revistas.usp.br/psicousp/article/view/161353> | A | licença desconhecida | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-032 | (2021). *Corpos flexíveis: a flexibilidade corporal possibilitada pela manifestação da Pombagira nas práticas afro-brasileiras*. In: Religare, v. 18, n. 1, p. 8-21 <https://periodicos.ufpb.br/index.php/religare/article/download/59594/35078/176650> | A | licença desconhecida | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-033 | Mariana Leal de Barros; José Francisco Miguel Henriques Bairrão. (2015). *Performances de gênero na umbanda: a pombagira como interpretação afro-brasileira de "mulher"?*. In: Revista do Instituto de Estudos Brasileiros, n. 62, p. 126-145 <https://revistas.usp.br/rieb/article/view/107220> | A | licença desconhecida | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-034 | *A sacralização das existências marginais: notas sobre a emergência da quimbanda nos cultos afro-gaúchos*. In: Religare (UFPB) <https://periodicos.ufpb.br/index.php/religare/article/view/59639> | A | licença desconhecida | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-035 | *Oração forte de Maria Padilha e São Cipriano para fazer a pessoa chorar no pé*. In: O Liberal (variedades) <https://www.oliberal.com/variedades/orac-o-forte-de-maria-padilha-e-s-o-cipriano-para-fazer-a-pessoa-chorar-no-pe-1.644039> | C | protegido | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-036 | E. Regis. (2024). *"Não sou mulher de Lúcifer, sou mãe dele": a Pombagira Dona Figueira*. In: Sacrilegens, v. 21, n. 2, p. 163-184 (DOI 10.34019/2237-6151.2024.v21.45706) <https://periodicos.ufjf.br/index.php/sacrilegens/article/view/45706> | A | licença desconhecida | só trecho de resultado de busca em 2026-12-06 | 0 |
+| ESP-037 | Luiz Antonio Simas; Luiz Rufino. (2018). *Fogo no mato: a ciência encantada das macumbas*. Mórula | B | protegido | citado por outra fonte (não consultado) | 0 |
 

@@ -167,6 +167,7 @@ export const TEMAS_SEMANTICOS = [
   "protecao", "fe", "magia", "feiticaria", "sorte", "caminho", "oportunidade", "abertura", "fechamento", "viagem",
   "mudanca", "estabilidade", "seguranca", "alegria", "beleza", "feminino", "masculino", "poder", "sexualidade",
   "consulente", "terceiro", "solidao", "tristeza", "cura", "esperanca", "liberdade", "aprisionamento",
+  "vitoria", "perigo", "ausencia", "surpresa", "confirmacao", "noticia", "intermediario", "doenca-simbolica",
 ] as const;
 export const TemaSemanticoSchema = z.enum(TEMAS_SEMANTICOS);
 export type TemaSemantico = z.infer<typeof TemaSemanticoSchema>;

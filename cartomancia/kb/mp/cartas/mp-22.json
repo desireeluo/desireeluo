@@ -1,0 +1,85 @@
+{
+ "id": "mp-22",
+ "numero": 22,
+ "nome": "Mãos que se Cumprimentam",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Negócios”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “União, Negócios que chegam”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-22"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Carta neutra e coadjuvante; trabalho e profissão; novas oportunidades de dinheiro ou trabalho.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c22"
+    }
+   ]
+  },
+  {
+   "texto": "Acordo, entendimento.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c22"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "alianca",
+   "trabalho",
+   "oportunidade",
+   "uniao",
+   "amizade"
+  ],
+  "polaridade": 1,
+  "papeis": [
+   "acontecimento"
+  ],
+  "indicadores": {
+   "conquista": 1,
+   "prosperidade": 1,
+   "decisao": 1,
+   "retorno": 1,
+   "intencao": 1,
+   "termino": -1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010",
+   "MP-020"
+  ]
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

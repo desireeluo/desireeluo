@@ -1,0 +1,81 @@
+{
+ "id": "mp-28",
+ "numero": 28,
+ "nome": "Cão",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Amigo”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Amigo Fiel, Aliado”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-28"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Aliado e apoio; amizade verdadeira ou falsa; protetor espiritual.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c28"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "amizade",
+   "lealdade",
+   "protecao",
+   "alianca"
+  ],
+  "polaridade": 2,
+  "papeis": [
+   "personagem",
+   "comportamento"
+  ],
+  "indicadores": {
+   "traicao": -1,
+   "falsidade": -1,
+   "intencao": 2,
+   "sentimento": 1,
+   "inveja": -1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010"
+  ],
+  "personagem": {
+   "genero": "indefinido",
+   "funcoes_possiveis": [
+    "amigo",
+    "aliado",
+    "protetor",
+    "protetor espiritual"
+   ]
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

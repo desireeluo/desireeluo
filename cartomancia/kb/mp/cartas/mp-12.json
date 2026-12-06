@@ -1,0 +1,88 @@
+{
+ "id": "mp-12",
+ "numero": 12,
+ "nome": "Punhal",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Negatividade”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Espiritualidade Menor”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-12"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Carta mística e tensa, ligada à espiritualidade, não necessariamente negativa.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c12"
+    }
+   ]
+  },
+  {
+   "texto": "Defesa e corte espiritual, ligada a Exus, Pombagiras e Ciganos.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c12"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "corte",
+   "espiritualidade",
+   "conflito",
+   "agressao",
+   "magia",
+   "protecao"
+  ],
+  "polaridade": -1,
+  "papeis": [
+   "acontecimento",
+   "ambiente"
+  ],
+  "indicadores": {
+   "interferencia-espiritual": 2,
+   "termino": 1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010",
+   "MP-020"
+  ],
+  "ambiente": "espiritual",
+  "modificador": {
+   "efeito": "intensifica",
+   "descricao": "acentua e corta: torna tenso o assunto das vizinhas"
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

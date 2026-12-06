@@ -1,0 +1,103 @@
+{
+ "id": "mp-03",
+ "numero": 3,
+ "nome": "Luva",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Passado”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Passado, Amor Perdido”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-03"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Carta neutra do passado e do tempo; numa jogada pode indicar demora.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c3"
+    }
+   ]
+  },
+  {
+   "texto": "Passado que pesa: segredos, perdas, saudade.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c3"
+    }
+   ]
+  },
+  {
+   "texto": "A luva encobre o que ainda está escondido.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-001",
+     "local": "O que cada carta traz"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "passado",
+   "lembranca",
+   "segredo",
+   "oculto",
+   "perda",
+   "atraso"
+  ],
+  "polaridade": 0,
+  "papeis": [
+   "tempo",
+   "acontecimento"
+  ],
+  "indicadores": {
+   "traicao": 1,
+   "falsidade": 1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-001",
+   "MP-010",
+   "MP-020"
+  ],
+  "polaridade_por_ambito": {
+   "amor": -1
+  },
+  "tempo": "passado",
+  "modificador": {
+   "efeito": "temporaliza",
+   "descricao": "leva o sentido das vizinhas para o passado ou indica demora"
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

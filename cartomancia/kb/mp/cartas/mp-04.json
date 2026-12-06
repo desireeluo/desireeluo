@@ -1,0 +1,74 @@
+{
+ "id": "mp-04",
+ "numero": 4,
+ "nome": "Vela",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Feitiço”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Magia, Feitiço”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-04"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Encantamento e trabalho espiritual, fé, intuição.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c4"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "magia",
+   "feiticaria",
+   "espiritualidade",
+   "fe",
+   "intuicao"
+  ],
+  "polaridade": 0,
+  "papeis": [
+   "acontecimento",
+   "ambiente"
+  ],
+  "indicadores": {
+   "interferencia-espiritual": 2
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010"
+  ],
+  "ambiente": "espiritual",
+  "modificador": {
+   "efeito": "qualifica",
+   "descricao": "dá às vizinhas um caráter espiritual ou mágico"
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

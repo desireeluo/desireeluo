@@ -1,0 +1,87 @@
+{
+ "id": "mp-14",
+ "numero": 14,
+ "nome": "Pulseira de Ouro",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Amor”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Grande Amor”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-14"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Bondade, boas intenções, amor sincero; o sentido final depende das vizinhas.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c14"
+    }
+   ]
+  },
+  {
+   "texto": "Amor leal, laço forte.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c14"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "amor",
+   "lealdade",
+   "compromisso",
+   "uniao",
+   "fidelidade"
+  ],
+  "polaridade": 2,
+  "papeis": [
+   "acontecimento",
+   "comportamento"
+  ],
+  "indicadores": {
+   "sentimento": 2,
+   "traicao": -1,
+   "intencao": 2,
+   "retorno": 1,
+   "desejo": 1,
+   "termino": -1,
+   "falsidade": -1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010",
+   "MP-020"
+  ]
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

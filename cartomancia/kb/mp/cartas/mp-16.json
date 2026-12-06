@@ -1,0 +1,82 @@
+{
+ "id": "mp-16",
+ "numero": 16,
+ "nome": "Quadro de Palhaço",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Alegria”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Alegrias e Comemorações”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-16"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Carta leve que suaviza as vizinhas; pode anunciar desejo realizado em breve.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c16"
+    }
+   ]
+  },
+  {
+   "texto": "Festa, bom humor.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c16"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "alegria",
+   "sorte",
+   "liberdade"
+  ],
+  "polaridade": 1,
+  "papeis": [
+   "acontecimento"
+  ],
+  "indicadores": {
+   "conquista": 1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010",
+   "MP-020"
+  ],
+  "modificador": {
+   "efeito": "suaviza",
+   "descricao": "deixa mais leve o assunto das vizinhas"
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "mp-30",
+ "numero": 30,
+ "nome": "Ferradura",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Sorte”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Boa Sorte”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-30"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Sorte, prosperidade, movimento favorável.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c30"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "sorte",
+   "prosperidade",
+   "oportunidade"
+  ],
+  "polaridade": 2,
+  "papeis": [
+   "acontecimento"
+  ],
+  "indicadores": {
+   "conquista": 1,
+   "prosperidade": 2,
+   "decisao": 1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010"
+  ]
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

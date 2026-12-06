@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { DivergenciaSchema } from "../comum";
+import { CitacaoSchema, DivergenciaSchema } from "../comum";
 import {
   AMBITOS,
   InterpSchema,
@@ -48,6 +48,8 @@ export const SemanticaCartaSchema = z
     natureza: NaturezaSchema,
     sustentacao: SustentacaoSchema,
     base_em: z.string().min(1),
+    /** Fontes dos sentidos em que a calibragem se apoia. */
+    fontes: z.array(CitacaoSchema).default([]),
   })
   .strict();
 export type SemanticaCarta = z.infer<typeof SemanticaCartaSchema>;

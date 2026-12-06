@@ -1,1 +1,714 @@
-[]
+[
+  {
+    "id": "MP-001",
+    "tipo": "site",
+    "titulo": "Maria Padilha: Baralho de 36 Cartas | Os Mistérios (página oficial do baralho, 'Maria Padilha — O Oráculo da Rainha')",
+    "autores": [],
+    "editora": "Os Mistérios",
+    "em": "osmisterios.com.br",
+    "url": "https://osmisterios.com.br/deck-maria-padilha.html",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "lido-integral",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "edicao-os-misterios",
+      "produto",
+      "metodo"
+    ],
+    "notas": "URL pedida https://osmisterios.com.br/mariapadilha/ redireciona para esta. Página comercial da própria editora: fonte primária para o que a editora declara do produto (kit, medidas, conteúdo da revista, 'não é Cigano'). Inclui imagens do kit (baralho-padilha-kit.jpg: caixa e revista com o título 'Os Mistérios de Maria Padilha') e do verso (verso-pilha-1800.jpg: selo de lacre 'Maria Padilha'/'MP'). Os textos alternativos das 36 imagens têm erros de número (ex.: arquivo carta-03 com alt 'Carta 13'); vale o número impresso na imagem. Escola/tradição: editora comercial de baralhos (Os Mistérios); cartomancia."
+  },
+  {
+    "id": "MP-002",
+    "tipo": "imagem",
+    "titulo": "Imagens das 36 cartas do baralho Maria Padilha (edição Os Mistérios) — carrossel da página oficial, arquivos carta-01.webp a carta-36.webp",
+    "autores": [],
+    "editora": "Os Mistérios",
+    "url": "https://osmisterios.com.br/assets/images/padilha/cartas-36/carta-01.webp",
+    "idioma": "pt-BR",
+    "confiabilidade": "A",
+    "licenca": "protegido",
+    "acesso": "lido-integral",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "edicao-os-misterios",
+      "nomes-das-cartas",
+      "imagem-das-cartas"
+    ],
+    "notas": "Face das 36 cartas publicada pela editora (reprodução digital, 320x503 px; pode diferir da tiragem física). Padrão: .../cartas-36/carta-NN.webp, NN=01..36. Cada imagem mostra número no topo, um símbolo e o título impresso embaixo. Lidas uma a uma pelo projeto em 2026-12-06. Primária para o título impresso nesta edição e para o símbolo desenhado. Escola/tradição: editora comercial de baralhos (Os Mistérios); cartomancia."
+  },
+  {
+    "id": "MP-003",
+    "tipo": "site",
+    "titulo": "Baralho Oráculo Os Mistérios de Maria Padilha — página do produto na Loja Os Mistérios",
+    "autores": [],
+    "editora": "Os Mistérios / Caminhos de Luz Artigos Religiosos",
+    "em": "lojaosmisterios.com.br",
+    "url": "https://www.lojaosmisterios.com.br/baralhos-e-tarot/mariapadilha/",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "lido-integral",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "edicao-os-misterios",
+      "produto"
+    ],
+    "notas": "Ficha técnica, EAN/GTIN 7793434188507 e SKU 19 no JSON-LD da página (não verificados em base GS1). Rodapé: Caminhos de Luz Artigos Religiosos, CNPJ 35.520.051/0001-29, São Paulo/SP. Meta description diz 'revista com 22 páginas' (o texto visível diz 26). Título SEO da página usa 'Baralho Tarot Cigano'. Preço visto: R$ 49,99 (de R$ 59,99) em 2026-12-06. Escola/tradição: editora comercial de baralhos (Os Mistérios); cartomancia."
+  },
+  {
+    "id": "MP-004",
+    "tipo": "site",
+    "titulo": "Curso Online do Baralho Maria Padilha — Os Mistérios (página do curso, Prof.ª Rhose de Souza 'Shuvanni')",
+    "autores": [],
+    "editora": "Os Mistérios",
+    "em": "osmisterios.com.br",
+    "url": "https://osmisterios.com.br/curso-maria-padilha.html",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "lido-integral",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "edicao-os-misterios",
+      "nomes-das-cartas",
+      "metodo",
+      "elementos"
+    ],
+    "notas": "Programa de 57 aulas: lista os 36 títulos das cartas por número (módulos 02-05, agrupados nos elementos Ar 1-9, Fogo 10-18, Água 19-27, Terra 28-36) e os nomes de 9 métodos de tiragem (módulo 07). Curso vendido na Hotmart; avaliações exibidas datadas de 07/01/2023 a 13/01/2024. Não declara autoria do baralho. Escola/tradição: editora comercial de baralhos (Os Mistérios); cartomancia."
+  },
+  {
+    "id": "MP-005",
+    "tipo": "site",
+    "titulo": "Os Mistérios — Explorar/Comparar os baralhos (hub de baralhos)",
+    "autores": [],
+    "editora": "Os Mistérios",
+    "em": "osmisterios.com.br",
+    "url": "https://osmisterios.com.br/hub-baralhos.html",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "lido-parcial",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "edicao-os-misterios",
+      "sistema",
+      "outros-baralhos"
+    ],
+    "notas": "Tabela comparativa: Maria Padilha = 'Outro sistema (não é Cigano)', 36 cartas, revista 26 p., Mesa Real '—'. Também descreve Maria Mulambo (Cigano/Lenormand) e Zé Pelintra (outro sistema, revista 22 p.). Marcava 'Sem estoque' para Maria Padilha em 2026-12-06. Escola/tradição: editora comercial de baralhos (Os Mistérios); cartomancia."
+  },
+  {
+    "id": "MP-006",
+    "tipo": "site",
+    "titulo": "Os Mistérios — página inicial ('Nossa história')",
+    "autores": [],
+    "editora": "Os Mistérios",
+    "em": "osmisterios.com.br",
+    "url": "https://osmisterios.com.br/",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "lido-integral",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "edicao-os-misterios",
+      "editora"
+    ],
+    "notas": "Seção 'Nossa história': origem no grupo Caminhos de Luz; 'O Primeiro Baralho': uma inspiração mediúnica apontou o caminho para Os Mistérios de Maria Padilha. Sem datas. Escola/tradição: editora comercial de baralhos (Os Mistérios); cartomancia."
+  },
+  {
+    "id": "MP-007",
+    "tipo": "imagem",
+    "titulo": "Os Mistérios — 'Nossa história' cap. 04/06 'Primeiro deck' (historia-04-maria-padilha.jpg)",
+    "autores": [],
+    "editora": "Os Mistérios",
+    "url": "https://osmisterios.com.br/os-misterios-core/assets/images/history/historia-04-maria-padilha.jpg",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "lido-integral",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "edicao-os-misterios",
+      "editora",
+      "registro"
+    ],
+    "notas": "Imagem institucional: '01 Primeiro deck', 'Os Mistérios de Maria Padilha', 'Marca registrada · Obra autoral · Certificado de registro de marca · Processo n.: 928359565' e a nota lateral 'datas a confirmar'. Número de processo não verificado no INPI (host não acessível). Escola/tradição: editora comercial de baralhos (Os Mistérios); cartomancia."
+  },
+  {
+    "id": "MP-008",
+    "tipo": "site",
+    "titulo": "Os Mistérios — Diários de estudo gratuitos (hub-diarios)",
+    "autores": [],
+    "editora": "Os Mistérios",
+    "em": "osmisterios.com.br",
+    "url": "https://osmisterios.com.br/hub-diarios.html",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "lido-integral",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "edicao-os-misterios",
+      "estudo"
+    ],
+    "notas": "Diário de Maria Padilha & Zé Pelintra (24 p., PDF gratuito mediante nome e e-mail; NÃO baixado). Diz que o QR code do livreto leva a esta página e que a revista traz os significados. Escola/tradição: editora comercial de baralhos (Os Mistérios); cartomancia."
+  },
+  {
+    "id": "MP-009",
+    "tipo": "site",
+    "titulo": "Os Mistérios — Livro 'Baralho Cigano: O Guia Definitivo' (página do livro)",
+    "autores": [],
+    "editora": "Os Mistérios",
+    "em": "osmisterios.com.br",
+    "url": "https://osmisterios.com.br/livro.html",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "lido-parcial",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "editora",
+      "edicao-os-misterios"
+    ],
+    "notas": "Usada só para dados da editora: Eloi Patinet apresentado como autor do livro e cofundador da editora Os Mistérios; venda pela loja oficial Caminhos de Luz (Artigos Religiosos). Escola/tradição: editora comercial de baralhos (Os Mistérios); cartomancia."
+  },
+  {
+    "id": "MP-010",
+    "tipo": "site",
+    "titulo": "Baralho de Maria Padilha Grátis — 3 cartas: passado, presente e futuro (Vida Tarot)",
+    "autores": [],
+    "ano": "2023",
+    "em": "gratis.vidatarot.com.br",
+    "url": "https://gratis.vidatarot.com.br/baralho-de-maria-padilha-gratis/",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "lido-integral",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "nomes-das-cartas",
+      "significados",
+      "metodo"
+    ],
+    "notas": "Jogo online com a mesma arte das cartas da edição Os Mistérios (amostra das cartas 11, 13 e 18 na imagem de instrução); verso exibido é diferente. Lista 36 títulos com palavras-chave (origem das palavras-chave não declarada). Publicada 2023-04-12, modificada 2024-09-25 (metadados da página). Site de venda de consultas. Escola/tradição: site comercial de consultas de tarô (Vida Tarot); cartomancia."
+  },
+  {
+    "id": "MP-011",
+    "tipo": "site",
+    "titulo": "Baralho de Maria Padilha: confira as mensagens das cartas para os 12 signos (Catraca Livre)",
+    "autores": [],
+    "em": "catracalivre.com.br",
+    "url": "https://catracalivre.com.br/noticias/baralho-de-maria-padilha-confira-as-mensagens-das-cartas-para-os-12-signos/",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "nomes-das-cartas"
+    ],
+    "notas": "Host não acessível (ENOTFOUND). Pelo resumo da busca: usa 'Pessoa Intermediária Homem' (Touro) e 'Pessoa Intermediária Mulher' (Capricórnio). Mesma matéria aparece na Super Rádio Tupi (tupi.fm). Data não vista. Escola/tradição: jornalismo de variedades/horóscopo."
+  },
+  {
+    "id": "MP-012",
+    "tipo": "site",
+    "titulo": "maria padilha previsoes signos (Boca)",
+    "autores": [],
+    "em": "boca.com.br",
+    "url": "https://boca.com.br/cultura/maria-padilha-previsoes-signos",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "nomes-das-cartas"
+    ],
+    "notas": "Não aberto. Pelo resumo da busca: atribui a Áries a carta 'Espiritualidade Maior'. Data não vista. Escola/tradição: jornalismo de variedades/horóscopo."
+  },
+  {
+    "id": "MP-013",
+    "tipo": "site",
+    "titulo": "Segredos de Maria Padilha: O Baralho - 36 Cartas para Imprimir (Hotmart)",
+    "autores": [],
+    "em": "hotmart.com",
+    "url": "https://hotmart.com/pt-br/marketplace/produtos/segredos-de-maria-padilha-o-baralho/E96725691T",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "segredos-de-maria-padilha",
+      "outros-baralhos"
+    ],
+    "notas": "Host não liberado. Pelo trecho: PDF com 36 cartas para imprimir + carta de Maria Padilha + verso, manual de significados resumidos e caixa para montar; cartas 9x6 cm. Autoria não vista no trecho (ver MP-018). Escola/tradição: cartomancia de praticante (Samantha/Lucia Macedo, taróloga e cartomante desde 2008 segundo o resumo de MP-018); deriva do sistema de Eliane Arthman (MP-019)."
+  },
+  {
+    "id": "MP-014",
+    "tipo": "livro",
+    "titulo": "Os Mistérios de Padilha (Hotmart)",
+    "autores": [
+      "Emelyn Chotté",
+      "Grazielle de Castro"
+    ],
+    "em": "hotmart.com",
+    "url": "https://hotmart.com/pt-br/marketplace/produtos/os-misterios-de-padilha/L96215018Q",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "outros-baralhos"
+    ],
+    "notas": "Pelo trecho: livro digital de Emelyn Chotté e Grazielle de Castro sobre as 36 cartas do 'Baralho de Maria Padilha'; não diz de qual edição. Escola/tradição: não identificada (produto comercial)."
+  },
+  {
+    "id": "MP-015",
+    "tipo": "site",
+    "titulo": "Curso do Baralho de Maria Padilha — Leitura Intuitiva e Oracular (Hotmart)",
+    "autores": [],
+    "em": "hotmart.com",
+    "url": "https://hotmart.com/pt-br/marketplace/produtos/baralho-de-maria-padilha-curso-completo-de-leitura-intuitiva-e-oracular/B105993793D",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "eliane-arthman",
+      "curso"
+    ],
+    "notas": "Pelo resumo da busca: ministrado por Aline Fernandes, baseado no sistema desenvolvido por Eliane Arthman. Escola/tradição: cursos comerciais de cartomancia ligados aos baralhos de Eliane Arthman."
+  },
+  {
+    "id": "MP-016",
+    "tipo": "site",
+    "titulo": "Mentoria - Baralho de pombogira por guiança de Maria Padilha das Almas (Hotmart)",
+    "autores": [],
+    "em": "hotmart.com",
+    "url": "https://hotmart.com/pt-br/marketplace/produtos/mentoria-formacao-iniciatica-ao-oraculo-de-maria-padilha-das-almas/U104818507U",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "outros-baralhos"
+    ],
+    "notas": "Só título e URL vistos. Escola/tradição: não identificada (produto comercial)."
+  },
+  {
+    "id": "MP-017",
+    "tipo": "site",
+    "titulo": "O Legítimo Tarô da Maria Padilha 36 Cartas Plastificado e Manual em Portugues (oferta Shopee via Melhor ao Preço)",
+    "autores": [],
+    "em": "melhoraopreco.com.br",
+    "url": "https://melhoraopreco.com.br/ofertas/shopee/6646646",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "outros-baralhos"
+    ],
+    "notas": "Só título visto; editora não identificada. Escola/tradição: não identificada (produto comercial)."
+  },
+  {
+    "id": "MP-018",
+    "tipo": "site",
+    "titulo": "Segredos de Maria Padilha O Baralho (loja Destino e Tarô)",
+    "autores": [
+      "Lucia Macedo (Samantha)"
+    ],
+    "em": "destinoetaro.com.br",
+    "url": "https://www.destinoetaro.com.br/segredos-de-maria-padilha-o-baralho_1",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "segredos-de-maria-padilha"
+    ],
+    "notas": "Host bloqueado (403). Pelo resumo da busca: autora Lucia Macedo ('Samantha', taróloga); 36 cartas numeradas + carta de Maria Padilha, caixa para imprimir, cartas 9x6 cm; PDF com manual de significados e um ritual; anuncia 'Volume 2'. Escola/tradição: cartomancia de praticante (Samantha/Lucia Macedo, taróloga e cartomante desde 2008 segundo o resumo de MP-018); deriva do sistema de Eliane Arthman (MP-019)."
+  },
+  {
+    "id": "MP-019",
+    "tipo": "site",
+    "titulo": "Baralho de Maria Padilha — página-índice do blog Destino e Tarô (Samantha, taróloga)",
+    "autores": [
+      "Samantha (Lucia Macedo)"
+    ],
+    "em": "samantha-tarologa.blogspot.com",
+    "url": "https://samantha-tarologa.blogspot.com/p/baralho-da-maria-padilha.html",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "segredos-de-maria-padilha",
+      "nomes-das-cartas",
+      "eliane-arthman"
+    ],
+    "notas": "Host bloqueado (403). Pelos resumos de busca: lista 'Carta N. Palavra | Símbolo' (ex.: '1. Conhecimento | Cristais', '31 - Perdas | Malandro') e diz que o baralho foi inspirado no Baralho da Maria Padilha criado por Eliane Arthman. Lista completa não vista. Escola/tradição: cartomancia de praticante (Samantha/Lucia Macedo, taróloga e cartomante desde 2008 segundo o resumo de MP-018); deriva do sistema de Eliane Arthman (MP-019)."
+  },
+  {
+    "id": "MP-020",
+    "tipo": "site",
+    "titulo": "Série 'Significado das Cartas de Maria Padilha' — blog Destino e Tarô (Samantha, taróloga), posts de 2021-08 a 2023-05",
+    "autores": [
+      "Samantha (Lucia Macedo)"
+    ],
+    "em": "samantha-tarologa.blogspot.com",
+    "url": "https://samantha-tarologa.blogspot.com/2021/08/significado-das-cartas-do-baralho-de.html",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "significados",
+      "personagens",
+      "metodo"
+    ],
+    "notas": "Host bloqueado. Só trechos/resumos de busca. Um post por carta; localizador = número da carta. URLs vistas: c1 2021/08/significado-das-cartas-do-baralho-de.html; c2 2021/09/significado-das-cartas-do-baralho-de.html; c3 2021/11/significado-das-cartas-de-maria-padilha.html; c5 2022/01/...padilha.html; c6 2022/02/...padilha.html; c7 2022/03/...padilha.html; c9 2022/04/...padilha.html; c11 2022/05/...padilha.html; c12 2022/05/..._0115711689.html; c13 2022/06/...padilha.html; c14 2022/06/..._01024727610.html; c15 2022/07/...padilha.html; c16 2022/07/..._01849106258.html; c18 2022/08/..._087982858.html; c19 2022/09/...padilha.html; c21 2022/10/...padilha.html; c22 2022/10/..._0379116757.html; c27 2023/01/...padilha.html; c29 2023/01/significado-da-carta-29-a-estrela-do-baralho-de-maria-padilha.html; c30 2023/01/significado-da-carta-30-ferradura-...; c31 2023/03/significado-da-carta-31-malandro-...; c32 2023/03/significado-da-carta-32-janela-...; c33 2023/04/significado-da-carta-33-porta-...; c34 2023/04/significado-da-carta-34-borboletas-...; c35 2023/05/significado-da-carta-35-colar-arrebentado-...; c36 2023/04/significado-da-carta-36-caminhos-de-sol.html. Não achados: 4, 8, 10, 17, 20, 23-26, 28 (podem existir). Escola/tradição: cartomancia de praticante (Samantha/Lucia Macedo, taróloga e cartomante desde 2008 segundo o resumo de MP-018); deriva do sistema de Eliane Arthman (MP-019)."
+  },
+  {
+    "id": "MP-021",
+    "tipo": "baralho",
+    "titulo": "Baralho Maria Padilha Série Ouro — Eliane Arthman (ficha na Amazon Brasil)",
+    "autores": [
+      "Eliane Arthman"
+    ],
+    "ano": "2024",
+    "url": "https://www.amazon.com.br/Eliane-Arthman-Baralho-Maria-Padilha/dp/6500999541",
+    "isbn": "9786500999549",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "eliane-arthman",
+      "edicoes"
+    ],
+    "notas": "Host bloqueado. Pelo resumo: ISBN-13 978-6500999549, data 1 jan. 2024, editora grafada 'Eliane Arthaman', 36 páginas (provavelmente contagem errada). Escola/tradição: não declarada (ficha comercial de loja)."
+  },
+  {
+    "id": "MP-022",
+    "tipo": "baralho",
+    "titulo": "Baralho da Maria Padilha Série Ouro — Loja e Editora Pavão Branco",
+    "autores": [
+      "Eliane Arthman"
+    ],
+    "url": "https://pavaobranco.com.br/produto/baralho-da-maria-padilha-serie-ouro/",
+    "isbn": "9786502126165",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "eliane-arthman",
+      "edicoes"
+    ],
+    "notas": "Host bloqueado. Pelo resumo: 36 cartas 9,5 x 7 cm, livreto explicativo de 28 páginas, ISBN 9786502126165. Escola/tradição: não declarada (ficha comercial de loja)."
+  },
+  {
+    "id": "MP-023",
+    "tipo": "baralho",
+    "titulo": "BOX Baralho da Maria Padilha (Eliane Arthman) — Pavão Branco",
+    "autores": [
+      "Eliane Arthman"
+    ],
+    "url": "https://pavaobranco.com.br/produto/box-baralho-da-maria-padilha-eliane-arthman/",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "eliane-arthman",
+      "edicoes"
+    ],
+    "notas": "Pelo resumo: manual de 40 páginas. Há também a página https://pavaobranco.com.br/produto/baralho-da-maria-padilha-eliane-arthman/ (só título visto). Escola/tradição: não declarada (ficha comercial de loja)."
+  },
+  {
+    "id": "MP-024",
+    "tipo": "baralho",
+    "titulo": "Baralho da Maria Padilha (Nova Edição) — Loja Simbólika",
+    "autores": [],
+    "ano": "2021",
+    "url": "https://loja.simbolika.com.br/baralho-da-maria-padilha-nova-edicao/",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "eliane-arthman",
+      "edicoes"
+    ],
+    "notas": "Pelo resumo: edição 1ª, ano de edição 2021, 40 páginas, 36 cartas; sem ISBN no trecho. Autoria não vista no trecho, mas veio em busca com 'Eliane Arthman'. Escola/tradição: não declarada (ficha comercial de loja)."
+  },
+  {
+    "id": "MP-025",
+    "tipo": "baralho",
+    "titulo": "Baralho da Maria Padilha com borda chanfrada — Loja Simbólika",
+    "autores": [],
+    "ano": "2019",
+    "url": "https://loja.simbolika.com.br/baralho-da-maria-padilha-com-borda-chanfrada",
+    "isbn": "9788545510000",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "edicoes"
+    ],
+    "notas": "Pelo resumo: 2ª edição, ano 2019, ISBN 9788545510000. Autoria não vista no trecho (atribuição a Eliane Arthman é provável, não confirmada). Escola/tradição: não declarada (ficha comercial de loja)."
+  },
+  {
+    "id": "MP-026",
+    "tipo": "baralho",
+    "titulo": "*lançamento* Baralho Às Maria Padilha, By Eliane Arthman (Mercado Livre)",
+    "autores": [
+      "Eliane Arthman"
+    ],
+    "ano": "2021",
+    "url": "https://produto.mercadolivre.com.br/MLB-1861600954-lancamento-baralho-s-maria-padilha-by-eliane-arthman-_JM",
+    "isbn": "9788592483487",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "eliane-arthman",
+      "edicoes"
+    ],
+    "notas": "Host bloqueado. Pelo resumo: lançamento abril/2021, ISBN 9788592483487 (ISBN não confirmado em outra base). O 'Às' do título pode indicar produto distinto do Baralho da Maria Padilha. Escola/tradição: não declarada (ficha comercial de loja)."
+  },
+  {
+    "id": "MP-027",
+    "tipo": "baralho",
+    "titulo": "Baralho da Maria Padilha - Nova Edição (Ponto Frio)",
+    "autores": [],
+    "url": "https://www.pontofrio.com.br/baralho-da-maria-padilha-nova-edicao/p/1539914600",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "edicoes"
+    ],
+    "notas": "Pelo resumo: 36 cartas + livreto de 116 páginas; dimensão do livro 11 x 15 cm; sem editora, ISBN ou ano no trecho. Escola/tradição: não declarada (ficha comercial de loja)."
+  },
+  {
+    "id": "MP-028",
+    "tipo": "baralho",
+    "titulo": "Baralho da Maria Padilha by Eliane Arthman (Americanas)",
+    "autores": [
+      "Eliane Arthman"
+    ],
+    "url": "https://www.americanas.com.br/produto/3670500194/baralho-da-maria-padilha-by-eliane-arthman",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "eliane-arthman",
+      "edicoes"
+    ],
+    "notas": "Pelo resumo: livreto explicativo com 115 páginas em espiral. Escola/tradição: não declarada (ficha comercial de loja)."
+  },
+  {
+    "id": "MP-029",
+    "tipo": "site",
+    "titulo": "Curso dos Baralhos de Eliane Arthman (Hotmart)",
+    "autores": [
+      "Eliane Arthman"
+    ],
+    "em": "hotmart.com",
+    "url": "https://hotmart.com/product/curso-dos-baralhos-de-eliane-arthman/J25720753P",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "eliane-arthman",
+      "curso",
+      "metodo"
+    ],
+    "notas": "Pelo resumo: ministrado pela própria autora; cobre a história dos baralhos de Eliane Arthman, o significado das cartas, 'A Cruz Mística' e 'Abrindo o Jogo'. Nota 4,0 (4 avaliações). Escola/tradição: cursos comerciais de cartomancia ligados aos baralhos de Eliane Arthman."
+  },
+  {
+    "id": "MP-030",
+    "tipo": "site",
+    "titulo": "Curso Online Baralho A Tábua dos Reis - Eliane Arthman (Hotmart)",
+    "autores": [
+      "Eliane Arthman"
+    ],
+    "em": "hotmart.com",
+    "url": "https://hotmart.com/pt-br/marketplace/produtos/curso-online-baralho-a-tabua-dos-reis/O42312125F",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "eliane-arthman",
+      "outros-baralhos"
+    ],
+    "notas": "Pelo resumo: curso ministrado pela autora Eliane Arthman sobre o baralho A Tábua dos Reis (15 aulas). Escola/tradição: cursos comerciais de cartomancia ligados aos baralhos de Eliane Arthman."
+  },
+  {
+    "id": "MP-031",
+    "tipo": "site",
+    "titulo": "Curso Baralho de Pombagira e Zé (Eliane Arthman) - Luana Di Maio Josy Ferreira (Hotmart)",
+    "autores": [],
+    "em": "hotmart.com",
+    "url": "https://hotmart.com/pt-br/marketplace/produtos/curso-baralho-de-pombagira-e-ze-eliane-arthman/V80164056V",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "eliane-arthman",
+      "outros-baralhos"
+    ],
+    "notas": "Pelo resumo: curso de terceiros sobre um baralho de Pombagira e Zé atribuído a Eliane Arthman (montagem da mesa, consagração, significados, tiragens). Escola/tradição: cursos comerciais de cartomancia ligados aos baralhos de Eliane Arthman."
+  },
+  {
+    "id": "MP-032",
+    "tipo": "site",
+    "titulo": "Eliane Arthman — resultados de busca no Mercado Livre",
+    "autores": [],
+    "em": "mercadolivre.com.br",
+    "url": "https://lista.mercadolivre.com.br/eliane-arthman",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "eliane-arthman",
+      "outros-baralhos"
+    ],
+    "notas": "Host bloqueado. Pelo resumo: baralhos com a marca da autora, incluindo 'Baralho Da Dona Sete - Pombagira' e 'Baralho Maria Padilha' (R$ 150-230, alguns com livro/manual). Escola/tradição: não declarada (ficha comercial de loja)."
+  },
+  {
+    "id": "MP-033",
+    "tipo": "site",
+    "titulo": "Guia Prático 'Baralho da Maria Padilha' (PDF, Universidade Carmem Romani Sunacai)",
+    "autores": [
+      "Carmem Romani Sunacai (Shuvani)"
+    ],
+    "ano": "2020",
+    "em": "carmemromanionline.com",
+    "url": "https://carmemromanionline.com/wp-content/uploads/2020/07/Guia-Baralho-Maria-Padilha_FINAL.pdf",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "metodo",
+      "cruz-mistica"
+    ],
+    "notas": "Host bloqueado (403). Pelos resumos de busca: autoria 'Shuvani' (Carmem Romani Sunacai); trata da história, das cartas e de métodos; a Cruz Mística forma uma cruz com nove cartas; cartas verticais = o que está por vir; cartas da esquerda = vida sentimental, pessoal e familiar. Não se sabe para qual edição do baralho foi escrito. Cópias no Scribd não foram usadas. Escola/tradição: escola que se apresenta como de 'Cultura e Tradição Cigana' (Universidade Carmem Romani Sunacai), segundo o trecho do PDF; não confundir com o baralho cigano."
+  },
+  {
+    "id": "MP-034",
+    "tipo": "site",
+    "titulo": "Baralho Olhos de Maria Padilha - Universidade Carmem Romani Sunacai (curso)",
+    "autores": [],
+    "em": "carmemromanionline.com",
+    "url": "https://carmemromanionline.com/cursos/baralho-olhos-de-maria-padilha/",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "outros-baralhos"
+    ],
+    "notas": "Pelo resumo: oráculo 'Olhos de Maria Padilha', cartas inspiracionais para médiuns; produto distinto. Escola/tradição: escola que se apresenta como de 'Cultura e Tradição Cigana' (Universidade Carmem Romani Sunacai), segundo o trecho do PDF; não confundir com o baralho cigano."
+  },
+  {
+    "id": "MP-035",
+    "tipo": "site",
+    "titulo": "O Mapa do Baralho de Maria Padilha (curso)",
+    "autores": [],
+    "em": "mapademariapadilha.com",
+    "url": "https://mapademariapadilha.com/",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "maria-padilha",
+      "metodo",
+      "curso"
+    ],
+    "notas": "Pelo resumo: lista de aulas inclui 'Método de tiragem 5, 7 e 9 cartas'; disposição não descrita. Edição do baralho usada não identificada. Escola/tradição: não identificada (produto comercial)."
+  },
+  {
+    "id": "MP-036",
+    "tipo": "site",
+    "titulo": "Cartas do Destino: Baralho Comum: Método A Cruz Mística (blog Destino e Tarô, 2018)",
+    "autores": [
+      "Samantha (Lucia Macedo)"
+    ],
+    "ano": "2018",
+    "em": "samantha-tarologa.blogspot.com",
+    "url": "https://samantha-tarologa.blogspot.com/2018/01/cartas-do-destino-baralho-comum-metodo.html",
+    "idioma": "pt-BR",
+    "confiabilidade": "C",
+    "licenca": "protegido",
+    "acesso": "apenas-trecho-de-busca",
+    "acessado_em": "2026-12-06",
+    "temas": [
+      "metodo",
+      "cruz-mistica"
+    ],
+    "notas": "Só título visto: mostra que o nome 'Cruz Mística' também é usado para baralho comum (não é exclusivo do baralho de Maria Padilha). Escola/tradição: cartomancia de praticante (Samantha/Lucia Macedo, taróloga e cartomante desde 2008 segundo o resumo de MP-018); deriva do sistema de Eliane Arthman (MP-019)."
+  }
+]

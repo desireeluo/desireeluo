@@ -1,0 +1,83 @@
+{
+ "id": "mp-33",
+ "numero": 33,
+ "nome": "Porta da Rua",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Fora de Casa”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Pela Porta da Rua”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-33"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Familiar que se muda; abrindo a Cruz Mística, situações fora de casa (trabalho, justiça, conflito, romance).",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c33"
+    }
+   ]
+  },
+  {
+   "texto": "Abertura e fechamento de ciclos.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c33"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "rua",
+   "externo",
+   "mudanca",
+   "ciclo"
+  ],
+  "polaridade": 0,
+  "papeis": [
+   "ambiente",
+   "acontecimento"
+  ],
+  "indicadores": {},
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010",
+   "MP-020"
+  ],
+  "ambiente": "rua",
+  "modificador": {
+   "efeito": "externaliza",
+   "descricao": "situa as vizinhas fora de casa: rua, trabalho, mundo externo"
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

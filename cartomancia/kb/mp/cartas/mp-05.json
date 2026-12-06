@@ -1,0 +1,87 @@
+{
+ "id": "mp-05",
+ "numero": 5,
+ "nome": "Moedas",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Riqueza”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Moedas, Riquezas”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-05"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Prosperidade e sorte material; com cartas negativas ao lado, prejuízo.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c5"
+    }
+   ]
+  },
+  {
+   "texto": "Dinheiro, trabalho, dívidas.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c5"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "dinheiro",
+   "prosperidade",
+   "material",
+   "trabalho"
+  ],
+  "polaridade": 1,
+  "papeis": [
+   "acontecimento",
+   "objeto"
+  ],
+  "indicadores": {
+   "prosperidade": 2,
+   "conquista": 1,
+   "interesse-financeiro": 1,
+   "decisao": 1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010",
+   "MP-020"
+  ],
+  "modificador": {
+   "efeito": "qualifica",
+   "descricao": "traz a dimensão material e financeira para as vizinhas"
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

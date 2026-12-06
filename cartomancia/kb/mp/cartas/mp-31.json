@@ -1,0 +1,100 @@
+{
+ "id": "mp-31",
+ "numero": 31,
+ "nome": "Malandro",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Perdas”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Roubo, Perda, Desgaste ou Pessoa Perigosa”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-31"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Roubo, perda, desgaste ou pessoa perigosa; cuidado com contratos; abrindo a Cruz Mística, cautela com dinheiro, imóveis, segurança e falsos amigos.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c31"
+    }
+   ]
+  },
+  {
+   "texto": "Engano, más intenções.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c31"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "perda",
+   "desgaste",
+   "engano",
+   "malicia",
+   "rua"
+  ],
+  "polaridade": -2,
+  "papeis": [
+   "personagem",
+   "acontecimento",
+   "comportamento"
+  ],
+  "indicadores": {
+   "falsidade": 2,
+   "intencao": -2,
+   "traicao": 1,
+   "interesse-financeiro": 2,
+   "prosperidade": -2,
+   "conquista": -1,
+   "decisao": -1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010",
+   "MP-020"
+  ],
+  "modificador": {
+   "efeito": "qualifica",
+   "descricao": "traz desgaste, perda ou malícia ao assunto das vizinhas"
+  },
+  "personagem": {
+   "genero": "indefinido",
+   "funcoes_possiveis": [
+    "pessoa de má intenção",
+    "falso amigo",
+    "figura que desgasta"
+   ]
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "mp-21",
+ "numero": 21,
+ "nome": "Véu da Noiva",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Casamento”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-21"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Compromisso sério e parceria, também no trabalho.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c21"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "compromisso",
+   "uniao",
+   "amor",
+   "alianca"
+  ],
+  "polaridade": 1,
+  "papeis": [
+   "acontecimento"
+  ],
+  "indicadores": {
+   "sentimento": 1,
+   "retorno": 1,
+   "termino": -1,
+   "intencao": 1,
+   "conquista": 1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010"
+  ]
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

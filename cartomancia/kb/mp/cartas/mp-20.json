@@ -1,0 +1,66 @@
+{
+ "id": "mp-20",
+ "numero": 20,
+ "nome": "Luz Vermelha",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Perigo no Caminho: Dificuldades”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-20"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Alerta: parar, rever o rumo, impedimento.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c20"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "perigo",
+   "obstaculo",
+   "atraso"
+  ],
+  "polaridade": -2,
+  "papeis": [
+   "acontecimento",
+   "conselho"
+  ],
+  "indicadores": {
+   "conquista": -2,
+   "decisao": -2,
+   "prosperidade": -1,
+   "retorno": -1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010"
+  ],
+  "modificador": {
+   "efeito": "bloqueia",
+   "descricao": "sinal de parada: pede revisão antes de seguir"
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

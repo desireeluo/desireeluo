@@ -1,0 +1,87 @@
+{
+ "id": "mp-19",
+ "numero": 19,
+ "nome": "Cigarro Aceso",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Vício”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Vício ou Teimosia”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-19"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Compulsão, excesso, conduta desviada; pode pedir limpeza espiritual da casa ou da pessoa.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c19"
+    }
+   ]
+  },
+  {
+   "texto": "Impulsividade.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c19"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "vicio",
+   "repeticao",
+   "desgaste",
+   "aprisionamento"
+  ],
+  "polaridade": -1,
+  "papeis": [
+   "comportamento"
+  ],
+  "indicadores": {
+   "traicao": 1,
+   "intencao": -1,
+   "interferencia-espiritual": 1,
+   "decisao": -1,
+   "prosperidade": -1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010",
+   "MP-020"
+  ],
+  "modificador": {
+   "efeito": "intensifica",
+   "descricao": "torna repetitivo, compulsivo ou teimoso o assunto das vizinhas"
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

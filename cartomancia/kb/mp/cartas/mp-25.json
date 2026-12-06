@@ -1,0 +1,77 @@
+{
+ "id": "mp-25",
+ "numero": 25,
+ "nome": "Saia de Mulher",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Pessoa Intermediária”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-25"
+    }
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Pessoa Intermediária Mulher”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-011"
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Mulher influente ou energia feminina; espírito protetor ou obsessor; ligação com Pombagira.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c25"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "feminino",
+   "terceiro",
+   "intermediario"
+  ],
+  "polaridade": 0,
+  "papeis": [
+   "personagem"
+  ],
+  "indicadores": {},
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010"
+  ],
+  "personagem": {
+   "genero": "feminino",
+   "funcoes_possiveis": [
+    "figura feminina intermediária",
+    "mulher influente",
+    "parceira",
+    "familiar",
+    "amiga",
+    "colega",
+    "rival",
+    "figura espiritual feminina"
+   ]
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "mp-29",
+ "numero": 29,
+ "nome": "Estrela de Davi",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Vitória”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-29"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Bênção e proteção espiritual; abrindo a Cruz Mística, vitória ou proteção forte.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c29"
+    }
+   ]
+  },
+  {
+   "texto": "Conquista, realização.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c29"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "vitoria",
+   "protecao",
+   "espiritualidade",
+   "sorte"
+  ],
+  "polaridade": 2,
+  "papeis": [
+   "acontecimento"
+  ],
+  "indicadores": {
+   "conquista": 2,
+   "prosperidade": 1,
+   "decisao": 1,
+   "interferencia-espiritual": -1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010",
+   "MP-020"
+  ]
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

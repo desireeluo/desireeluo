@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "id": "GER-001",
+  "tipo": "outro",
+  "titulo": "Briefing do projeto ARCANA — orientações interpretativas da cartomante (usuária do app)",
+  "autores": [
+   "usuária do app (cartomante)"
+  ],
+  "ano": "2026",
+  "idioma": "pt-BR",
+  "confiabilidade": "C",
+  "licenca": "desconhecida",
+  "acesso": "lido-integral",
+  "acessado_em": "2026-12-06",
+  "temas": [
+   "maria-padilha",
+   "combinacoes",
+   "metodo-9-cartas",
+   "personagens"
+  ],
+  "notas": "Exemplos de leitura dados pela própria cartomante no briefing (ex.: Malandro+Moedas, Saia+Luva, Saia+Porta da Rua, Saia+Cão; caso do casamento 31 26 28 / 33 06 03 / 05 19 25). Prática da usuária, não fonte publicada."
+ }
+]

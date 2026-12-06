@@ -1,0 +1,92 @@
+{
+ "id": "mp-09",
+ "numero": 9,
+ "nome": "Poltrona Negra",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Doença”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Morte ou Alguém que foi embora”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-09"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Problemas de várias ordens; pode apontar um Exu ou uma Pombagira.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-020",
+     "local": "c9"
+    }
+   ]
+  },
+  {
+   "texto": "Ausência e partida, antepassados, mediunidade, energias pesadas.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c9"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "ausencia",
+   "perda",
+   "fim",
+   "solidao",
+   "tristeza",
+   "espiritualidade",
+   "doenca-simbolica"
+  ],
+  "polaridade": -2,
+  "papeis": [
+   "acontecimento",
+   "ambiente"
+  ],
+  "indicadores": {
+   "termino": 1,
+   "retorno": -1,
+   "conquista": -1,
+   "prosperidade": -1,
+   "interferencia-espiritual": 1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010",
+   "MP-020"
+  ],
+  "ambiente": "espiritual",
+  "modificador": {
+   "efeito": "bloqueia",
+   "descricao": "esvazia ou retira força do que está ao lado"
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

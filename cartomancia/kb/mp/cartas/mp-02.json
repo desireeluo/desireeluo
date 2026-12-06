@@ -1,0 +1,73 @@
+{
+ "id": "mp-02",
+ "numero": 2,
+ "nome": "Lápis",
+ "nome_alternativo": [
+  {
+   "texto": "Título em outra edição/fonte: “Mensagens”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    "MP-019"
+   ]
+  },
+  {
+   "texto": "Título em outra edição/fonte: “Notícias Breves”.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-002",
+     "local": "carta-02"
+    }
+   ]
+  }
+ ],
+ "significados_complementares": [
+  {
+   "texto": "Mensagens e conversas rápidas; prazo curto.",
+   "natureza": "fonte",
+   "sustentacao": "fraca",
+   "fontes": [
+    {
+     "fonte": "MP-010",
+     "local": "c2"
+    }
+   ]
+  }
+ ],
+ "aspectos": {},
+ "funcoes": {},
+ "ambitos": {},
+ "posicoes": {},
+ "semantica": {
+  "temas": [
+   "comunicacao",
+   "mensagem",
+   "noticia",
+   "documento"
+  ],
+  "polaridade": 0,
+  "papeis": [
+   "acontecimento",
+   "tempo"
+  ],
+  "indicadores": {
+   "retorno": 1
+  },
+  "natureza": "sistema",
+  "sustentacao": "fraca",
+  "base_em": "calibragem do projeto a partir dos sentidos públicos registrados (sites de praticante, confiabilidade C); revisar com o manual",
+  "fontes": [
+   "MP-010"
+  ],
+  "tempo": "rapido",
+  "modificador": {
+   "efeito": "temporaliza",
+   "descricao": "indica comunicação e prazo curto para o assunto das vizinhas"
+  }
+ },
+ "lacunas": [
+  "significado do manual da usuária (camada privada, fotos pendentes)"
+ ]
+}

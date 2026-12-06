@@ -4,12 +4,12 @@
 > usuária fica na camada privada importada no aparelho e **não** é contado aqui.
 > "sistema" = expansão simbólica autoral do app; "fonte"/"tradicao" = documentado com fonte.
 
-## Fichas das cartas: 0/36 (0%)
+## Fichas das cartas: 36/36 (100%)
 
 | campo | cartas com conteúdo | por natureza |
 |---|---|---|
 | simbologia_central | 0/36 (0%) | — |
-| significados_complementares | 0/36 (0%) | — |
+| significados_complementares | 36/36 (100%) | fonte: 59 |
 | descricao_visual | 0/36 (0%) | — |
 | aspectos (5) | 0/36 (0%) | — |
 | funcoes (7) | 0/36 (0%) | — |
@@ -44,4 +44,4 @@ Por natureza (principal): —
 - Modelos de frase: 0
 - Entradas espirituais/históricas: 0
 
-## Fontes: 56
+## Fontes: 74
