@@ -1,0 +1,6 @@
+node_modules/
+dist/
+coverage/
+# Transcrição do livreto da usuária e backups pessoais: nunca versionar.
+private/*
+!private/README.md
