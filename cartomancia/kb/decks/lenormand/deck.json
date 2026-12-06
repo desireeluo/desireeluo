@@ -1,0 +1,7 @@
+{
+  "id": "lenormand",
+  "nome": "Petit Lenormand (Baralho Cigano)",
+  "total_cartas": 36,
+  "gramatica": "lenormand",
+  "lacunas": ["descricao", "historia", "metodo_de_leitura"]
+}

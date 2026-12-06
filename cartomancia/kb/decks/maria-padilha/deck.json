@@ -1,0 +1,7 @@
+{
+  "id": "maria-padilha",
+  "nome": "Baralho de Maria Padilha",
+  "total_cartas": 36,
+  "gramatica": "maria-padilha",
+  "lacunas": ["edicao", "descricao", "historia", "metodo_de_leitura"]
+}

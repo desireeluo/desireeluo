@@ -1,0 +1,26 @@
+{
+  "name": "cartomancia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ferramenta local-first de cartomancia: Baralho de Maria Padilha, Lenormand/Baralho Cigano e Tarô de Marselha.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx scripts/validate-kb.ts",
+    "audit:sources": "tsx scripts/validate-kb.ts --strict",
+    "sources:md": "tsx scripts/gen-sources-md.ts",
+    "lacunas": "tsx scripts/gen-lacunas.ts",
+    "check": "npm run typecheck && npm run validate && npm test"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
